@@ -1,0 +1,9 @@
+namespace Domain.Entities;
+
+public class Region
+{
+    public Guid Id { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public ICollection<Ovd> Ovds { get; set; } = [];
+    public ICollection<Workstation> Workstations { get; set; } = [];
+}

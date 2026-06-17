@@ -1,0 +1,86 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ovd-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: security_monitoring
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: ovd-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: ovd-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ovd-backend
+    ports:
+      - "5000:8080"
+    environment:
+      ConnectionStrings__DefaultConnection: Host=postgres;Database=security_monitoring;Username=postgres;Password=postgres
+      Jwt__Secret: your-super-secret-key-min-32-chars-long!
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      rabbitmq:
+        condition: service_started
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: ovd-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+  guacamole:
+    image: guacamole/guacamole:latest
+    container_name: ovd-guacamole
+    ports:
+      - "8080:8080"
+    environment:
+      GUACD_HOSTNAME: guacd
+      POSTGRESQL_HOSTNAME: postgres
+      POSTGRESQL_DATABASE: security_monitoring
+      POSTGRESQL_USERNAME: postgres
+      POSTGRESQL_PASSWORD: postgres
+    depends_on:
+      - guacd
+      - postgres
+
+  guacd:
+    image: guacamole/guacd:latest
+    container_name: ovd-guacd
+
+volumes:
+  postgres_data:
+  redis_data:
+  rabbitmq_data:

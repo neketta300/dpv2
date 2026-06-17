@@ -1,0 +1,1202 @@
+2026-05-23 13:36:05.368 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-23 13:40:44.353 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-23 13:52:06.382 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-23 14:08:43.230 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-23 14:10:18.953 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-23 14:11:30.610 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-23 14:11:30.609 +03:00 [INF] Служба очистки процессов запущена
+2026-05-23 14:11:52.126 +03:00 [INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 2.2058 ms
+2026-05-23 14:11:52.957 +03:00 [INF] HTTP POST /api/v1/auth/login responded 200 in 806.3539 ms
+2026-05-23 14:11:52.971 +03:00 [INF] HTTP OPTIONS /hubs/notifications/negotiate responded 204 in 0.3710 ms
+2026-05-23 14:11:53.025 +03:00 [INF] HTTP POST /hubs/notifications/negotiate responded 200 in 48.5747 ms
+2026-05-23 14:11:53.079 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.1284 ms
+2026-05-23 14:11:53.080 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0677 ms
+2026-05-23 14:11:53.080 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0340 ms
+2026-05-23 14:11:53.080 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0356 ms
+2026-05-23 14:11:53.195 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 100.3464 ms
+2026-05-23 14:11:53.226 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 123.2147 ms
+2026-05-23 14:11:53.231 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 138.4295 ms
+2026-05-23 14:11:53.231 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 129.5753 ms
+2026-05-23 14:12:03.059 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0787 ms
+2026-05-23 14:12:03.059 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0759 ms
+2026-05-23 14:12:03.078 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 14.9362 ms
+2026-05-23 14:12:03.095 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 29.3335 ms
+2026-05-23 14:12:05.131 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 27.0589 ms
+2026-05-23 14:12:05.175 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 14.9550 ms
+2026-05-23 14:12:13.071 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0679 ms
+2026-05-23 14:12:13.072 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0335 ms
+2026-05-23 14:12:13.084 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.5046 ms
+2026-05-23 14:12:13.099 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 21.4635 ms
+2026-05-23 14:12:23.083 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0444 ms
+2026-05-23 14:12:23.084 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0102 ms
+2026-05-23 14:12:23.099 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.0023 ms
+2026-05-23 14:12:23.114 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 21.1868 ms
+2026-05-23 14:12:26.073 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.2775 ms
+2026-05-23 14:12:26.229 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 67.3764 ms
+2026-05-23 14:12:26.405 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 28.3251 ms
+2026-05-23 14:12:26.497 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 86.3362 ms
+2026-05-23 14:12:26.876 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 10.6599 ms
+2026-05-23 14:12:27.217 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.1683 ms
+2026-05-23 14:12:27.537 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 10.8505 ms
+2026-05-23 14:12:27.887 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 11.7715 ms
+2026-05-23 14:12:27.914 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 18.3813 ms
+2026-05-23 14:12:28.095 +03:00 [INF] HTTP GET /hubs/notifications responded 101 in 35000.5679 ms
+2026-05-23 14:12:28.104 +03:00 [INF] HTTP OPTIONS /hubs/notifications/negotiate responded 204 in 0.1307 ms
+2026-05-23 14:12:28.112 +03:00 [INF] HTTP POST /hubs/notifications/negotiate responded 200 in 0.4935 ms
+2026-05-23 14:12:30.119 +03:00 [INF] HTTP GET /hubs/notifications responded 101 in 2001.0405 ms
+2026-05-23 14:12:30.558 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.1159 ms
+2026-05-23 14:12:30.558 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.1652 ms
+2026-05-23 14:12:30.558 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0214 ms
+2026-05-23 14:12:30.558 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0288 ms
+2026-05-23 14:12:30.581 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 10.2881 ms
+2026-05-23 14:12:30.586 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.2953 ms
+2026-05-23 14:12:30.589 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 22.4395 ms
+2026-05-23 14:12:30.597 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 23.7605 ms
+2026-05-23 14:12:34.296 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0526 ms
+2026-05-23 14:12:34.296 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0472 ms
+2026-05-23 14:12:34.296 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0435 ms
+2026-05-23 14:12:34.296 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0073 ms
+2026-05-23 14:12:34.297 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0330 ms
+2026-05-23 14:12:34.297 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0143 ms
+2026-05-23 14:12:34.307 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 5.1405 ms
+2026-05-23 14:12:34.311 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.5299 ms
+2026-05-23 14:12:34.317 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 3.0262 ms
+2026-05-23 14:12:34.321 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.6348 ms
+2026-05-23 14:12:34.360 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 51.0978 ms
+2026-05-23 14:12:34.360 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 55.7695 ms
+2026-05-23 14:12:36.525 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/d9d95750-6aa9-43e6-9834-b7323332f150 responded 204 in 0.0299 ms
+2026-05-23 14:12:36.564 +03:00 [INF] HTTP DELETE /api/v1/workstations/d9d95750-6aa9-43e6-9834-b7323332f150 responded 200 in 34.4557 ms
+2026-05-23 14:12:37.461 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.5019 ms
+2026-05-23 14:12:39.058 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0380 ms
+2026-05-23 14:12:39.058 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0221 ms
+2026-05-23 14:12:39.059 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0330 ms
+2026-05-23 14:12:39.059 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0154 ms
+2026-05-23 14:12:39.076 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.8982 ms
+2026-05-23 14:12:39.080 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 10.6186 ms
+2026-05-23 14:12:39.084 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 21.0975 ms
+2026-05-23 14:12:39.098 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 23.6825 ms
+2026-05-23 14:12:39.946 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 575.6282 ms
+2026-05-23 14:12:40.053 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 60.9734 ms
+2026-05-23 14:12:49.055 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0208 ms
+2026-05-23 14:12:49.056 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0136 ms
+2026-05-23 14:12:49.069 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.6217 ms
+2026-05-23 14:12:49.080 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 17.1561 ms
+2026-05-23 14:12:59.670 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0200 ms
+2026-05-23 14:12:59.670 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0220 ms
+2026-05-23 14:12:59.680 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.9391 ms
+2026-05-23 14:12:59.690 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 16.5036 ms
+2026-05-23 14:13:10.068 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7424 ms
+2026-05-23 14:13:10.073 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.6198 ms
+2026-05-23 14:13:11.805 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0426 ms
+2026-05-23 14:13:11.805 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0033 ms
+2026-05-23 14:13:11.950 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.4409 ms
+2026-05-23 14:13:11.965 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 21.0104 ms
+2026-05-23 14:13:14.415 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0123 ms
+2026-05-23 14:13:14.415 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0344 ms
+2026-05-23 14:13:14.415 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0464 ms
+2026-05-23 14:13:14.416 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0193 ms
+2026-05-23 14:13:14.416 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0115 ms
+2026-05-23 14:13:14.416 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0079 ms
+2026-05-23 14:13:14.424 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 3.1225 ms
+2026-05-23 14:13:14.426 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.3236 ms
+2026-05-23 14:13:14.429 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 3.1580 ms
+2026-05-23 14:13:14.433 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.8530 ms
+2026-05-23 14:13:14.435 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.2966 ms
+2026-05-23 14:13:14.437 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.6285 ms
+2026-05-23 14:13:15.741 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0204 ms
+2026-05-23 14:13:15.741 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0205 ms
+2026-05-23 14:13:15.792 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 35.6124 ms
+2026-05-23 14:13:15.792 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 38.0808 ms
+2026-05-23 14:13:20.808 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 200.3770 ms
+2026-05-23 14:13:20.866 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 16.9494 ms
+2026-05-23 14:13:45.668 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0175 ms
+2026-05-23 14:13:45.675 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.7235 ms
+2026-05-23 14:13:50.881 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.3432 ms
+2026-05-23 14:13:50.886 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.7362 ms
+2026-05-23 14:14:02.061 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 179.8271 ms
+2026-05-23 14:14:02.121 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 7.1579 ms
+2026-05-23 14:14:11.314 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0152 ms
+2026-05-23 14:14:11.314 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0202 ms
+2026-05-23 14:14:11.374 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 55.2033 ms
+2026-05-23 14:14:11.374 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 55.5358 ms
+2026-05-23 14:14:14.102 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0233 ms
+2026-05-23 14:14:14.102 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0633 ms
+2026-05-23 14:14:14.102 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0128 ms
+2026-05-23 14:14:14.102 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0067 ms
+2026-05-23 14:14:14.115 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.4583 ms
+2026-05-23 14:14:14.121 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.1673 ms
+2026-05-23 14:14:14.128 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 18.8895 ms
+2026-05-23 14:14:14.136 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 20.6757 ms
+2026-05-23 14:14:24.072 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0167 ms
+2026-05-23 14:14:24.072 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0094 ms
+2026-05-23 14:14:24.086 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.8993 ms
+2026-05-23 14:14:24.104 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 23.4320 ms
+2026-05-23 14:14:32.152 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.4219 ms
+2026-05-23 14:14:32.158 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.4687 ms
+2026-05-23 14:14:34.077 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0140 ms
+2026-05-23 14:14:34.077 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0139 ms
+2026-05-23 14:14:34.088 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 7.4401 ms
+2026-05-23 14:14:34.099 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 15.7216 ms
+2026-05-23 14:14:42.638 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 178.2374 ms
+2026-05-23 14:14:42.680 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 7.3699 ms
+2026-05-23 14:14:47.276 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0272 ms
+2026-05-23 14:14:47.277 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0117 ms
+2026-05-23 14:14:47.292 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.8003 ms
+2026-05-23 14:14:47.302 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 16.6034 ms
+2026-05-23 14:14:49.690 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0211 ms
+2026-05-23 14:14:49.690 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0085 ms
+2026-05-23 14:14:49.690 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0045 ms
+2026-05-23 14:14:49.691 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0087 ms
+2026-05-23 14:14:49.691 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0182 ms
+2026-05-23 14:14:49.691 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0064 ms
+2026-05-23 14:14:49.698 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.4784 ms
+2026-05-23 14:14:49.699 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 1.8874 ms
+2026-05-23 14:14:49.705 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.4961 ms
+2026-05-23 14:14:49.705 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 1.8216 ms
+2026-05-23 14:14:49.708 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.0625 ms
+2026-05-23 14:14:49.711 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.1173 ms
+2026-05-23 14:14:53.463 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0184 ms
+2026-05-23 14:14:53.464 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0219 ms
+2026-05-23 14:14:53.469 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.6654 ms
+2026-05-23 14:14:53.471 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.8227 ms
+2026-05-23 14:14:55.439 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0147 ms
+2026-05-23 14:14:55.439 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0145 ms
+2026-05-23 14:14:55.472 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 26.3268 ms
+2026-05-23 14:14:55.472 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 27.8361 ms
+2026-05-23 14:14:56.502 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0215 ms
+2026-05-23 14:14:56.503 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.1540 ms
+2026-05-23 14:14:56.541 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 22.0325 ms
+2026-05-23 14:14:56.541 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 21.7706 ms
+2026-05-23 14:15:01.186 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0179 ms
+2026-05-23 14:15:01.187 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0191 ms
+2026-05-23 14:15:01.202 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 18.7131 ms
+2026-05-23 14:15:01.203 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 7.7233 ms
+2026-05-23 14:15:01.203 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 18.5043 ms
+2026-05-23 14:15:01.206 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.0720 ms
+2026-05-23 14:15:11.740 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0162 ms
+2026-05-23 14:15:11.740 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0031 ms
+2026-05-23 14:15:11.752 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.9751 ms
+2026-05-23 14:15:11.766 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 19.5116 ms
+2026-05-23 14:15:12.697 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.9111 ms
+2026-05-23 14:15:12.702 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.6906 ms
+2026-05-23 14:15:21.774 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0160 ms
+2026-05-23 14:15:21.774 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0159 ms
+2026-05-23 14:15:21.784 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.8824 ms
+2026-05-23 14:15:21.830 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 14.6216 ms
+2026-05-23 14:15:23.091 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 149.7794 ms
+2026-05-23 14:15:23.132 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.6307 ms
+2026-05-23 14:15:31.780 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0280 ms
+2026-05-23 14:15:31.780 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0681 ms
+2026-05-23 14:15:31.798 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.3423 ms
+2026-05-23 14:15:31.811 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 17.3929 ms
+2026-05-23 14:15:43.794 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0186 ms
+2026-05-23 14:15:43.794 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0185 ms
+2026-05-23 14:15:43.806 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.0995 ms
+2026-05-23 14:15:43.816 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 17.7283 ms
+2026-05-23 14:15:52.999 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0152 ms
+2026-05-23 14:15:52.999 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0172 ms
+2026-05-23 14:15:53.010 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.1070 ms
+2026-05-23 14:15:53.023 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 18.5652 ms
+2026-05-23 14:15:53.139 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.2995 ms
+2026-05-23 14:15:53.144 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.3134 ms
+2026-05-23 14:16:03.011 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0160 ms
+2026-05-23 14:16:03.011 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0068 ms
+2026-05-23 14:16:03.021 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.0078 ms
+2026-05-23 14:16:03.033 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 16.7794 ms
+2026-05-23 14:16:03.197 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 211.1422 ms
+2026-05-23 14:16:03.242 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.8185 ms
+2026-05-23 14:16:15.306 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0139 ms
+2026-05-23 14:16:15.306 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0030 ms
+2026-05-23 14:16:15.326 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.0575 ms
+2026-05-23 14:16:15.340 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 16.3645 ms
+2026-05-23 14:16:24.246 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0142 ms
+2026-05-23 14:16:24.246 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0099 ms
+2026-05-23 14:16:24.258 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.7691 ms
+2026-05-23 14:16:24.276 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 19.1638 ms
+2026-05-23 14:16:33.261 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.0454 ms
+2026-05-23 14:16:33.268 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.5033 ms
+2026-05-23 14:16:34.475 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0143 ms
+2026-05-23 14:16:34.475 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0170 ms
+2026-05-23 14:16:34.552 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 18.3928 ms
+2026-05-23 14:16:34.605 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 69.7989 ms
+2026-05-23 14:16:43.389 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 195.3704 ms
+2026-05-23 14:16:43.433 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 8.1958 ms
+2026-05-23 14:16:45.414 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0170 ms
+2026-05-23 14:16:45.415 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0169 ms
+2026-05-23 14:16:45.424 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 6.8566 ms
+2026-05-23 14:16:45.438 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 17.9632 ms
+2026-05-23 14:16:52.979 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0161 ms
+2026-05-23 14:16:52.979 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0516 ms
+2026-05-23 14:16:52.979 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0044 ms
+2026-05-23 14:16:52.980 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0054 ms
+2026-05-23 14:16:52.980 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0158 ms
+2026-05-23 14:16:52.980 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0101 ms
+2026-05-23 14:16:52.987 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.8402 ms
+2026-05-23 14:16:52.987 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.7508 ms
+2026-05-23 14:16:52.995 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.5769 ms
+2026-05-23 14:16:52.997 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 1.9720 ms
+2026-05-23 14:16:53.000 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.3182 ms
+2026-05-23 14:16:53.048 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 62.2339 ms
+2026-05-23 14:16:58.600 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0140 ms
+2026-05-23 14:16:58.600 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0142 ms
+2026-05-23 14:16:58.607 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 3.0173 ms
+2026-05-23 14:16:58.608 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.3839 ms
+2026-05-23 14:17:03.626 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0225 ms
+2026-05-23 14:17:03.626 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0107 ms
+2026-05-23 14:17:03.643 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.1890 ms
+2026-05-23 14:17:03.646 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 4.9667 ms
+2026-05-23 14:17:05.804 +03:00 [INF] HTTP POST /api/v1/devices/removed responded 200 in 14.4660 ms
+2026-05-23 14:17:12.328 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0142 ms
+2026-05-23 14:17:12.328 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0142 ms
+2026-05-23 14:17:12.334 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.6746 ms
+2026-05-23 14:17:12.343 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 3.6350 ms
+2026-05-23 14:17:13.446 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.7556 ms
+2026-05-23 14:17:13.451 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.3747 ms
+2026-05-23 14:17:18.912 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 9.7431 ms
+2026-05-23 14:17:23.915 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 216.7486 ms
+2026-05-23 14:17:23.955 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.7049 ms
+2026-05-23 14:17:43.938 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0159 ms
+2026-05-23 14:17:43.944 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.0375 ms
+2026-05-23 14:17:53.963 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.4210 ms
+2026-05-23 14:17:53.969 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.4265 ms
+2026-05-23 14:18:03.731 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 156.7731 ms
+2026-05-23 14:18:03.769 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.9605 ms
+2026-05-23 14:18:15.540 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0171 ms
+2026-05-23 14:18:15.547 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.1146 ms
+2026-05-23 14:18:33.792 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.2531 ms
+2026-05-23 14:18:33.797 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.0454 ms
+2026-05-23 14:18:43.521 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 157.3864 ms
+2026-05-23 14:18:43.563 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.0283 ms
+2026-05-23 14:18:48.650 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0173 ms
+2026-05-23 14:18:48.657 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.3692 ms
+2026-05-23 14:19:13.575 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.2826 ms
+2026-05-23 14:19:13.580 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.0951 ms
+2026-05-23 14:19:21.784 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0154 ms
+2026-05-23 14:19:21.793 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.1194 ms
+2026-05-23 14:19:24.416 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 227.2096 ms
+2026-05-23 14:19:24.475 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 7.3013 ms
+2026-05-23 14:19:54.488 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7125 ms
+2026-05-23 14:19:54.496 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 5.0603 ms
+2026-05-23 14:19:54.875 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0197 ms
+2026-05-23 14:19:54.885 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 3.4497 ms
+2026-05-23 14:20:08.310 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 231.5603 ms
+2026-05-23 14:20:08.354 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 8.1514 ms
+2026-05-23 14:20:26.675 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0163 ms
+2026-05-23 14:20:26.682 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.0671 ms
+2026-05-23 14:20:38.372 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 11.4419 ms
+2026-05-23 14:20:38.380 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.9556 ms
+2026-05-23 14:20:48.040 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 184.8935 ms
+2026-05-23 14:20:48.099 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 15.3956 ms
+2026-05-23 14:20:59.572 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0260 ms
+2026-05-23 14:20:59.579 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.5339 ms
+2026-05-23 14:21:18.121 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7420 ms
+2026-05-23 14:21:18.127 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.5330 ms
+2026-05-23 14:21:28.572 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 160.1607 ms
+2026-05-23 14:21:28.612 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.5203 ms
+2026-05-23 14:21:31.143 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0175 ms
+2026-05-23 14:21:31.214 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 65.9455 ms
+2026-05-23 14:21:58.636 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.0089 ms
+2026-05-23 14:21:58.643 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.1444 ms
+2026-05-23 14:22:01.132 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0194 ms
+2026-05-23 14:22:01.154 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.9212 ms
+2026-05-23 14:22:09.090 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 147.1300 ms
+2026-05-23 14:22:09.129 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.8991 ms
+2026-05-23 14:22:34.227 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0172 ms
+2026-05-23 14:22:34.233 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.1756 ms
+2026-05-23 14:22:39.149 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.5862 ms
+2026-05-23 14:22:39.155 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.7415 ms
+2026-05-23 14:22:49.238 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 150.0828 ms
+2026-05-23 14:22:49.286 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 13.9335 ms
+2026-05-23 14:23:07.324 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0163 ms
+2026-05-23 14:23:07.329 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.3205 ms
+2026-05-23 14:23:12.233 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.2885 ms
+2026-05-23 14:23:19.302 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7909 ms
+2026-05-23 14:23:19.312 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 7.7047 ms
+2026-05-23 14:23:31.019 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 170.5668 ms
+2026-05-23 14:23:31.058 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.3394 ms
+2026-05-23 14:23:42.293 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0182 ms
+2026-05-23 14:23:42.302 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 4.2637 ms
+2026-05-23 14:24:01.069 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.4404 ms
+2026-05-23 14:24:01.079 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 6.0511 ms
+2026-05-23 14:24:11.263 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 150.9426 ms
+2026-05-23 14:24:11.301 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.2192 ms
+2026-05-23 14:24:15.375 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0289 ms
+2026-05-23 14:24:15.384 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.6759 ms
+2026-05-23 14:24:41.312 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.3194 ms
+2026-05-23 14:24:41.317 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.0294 ms
+2026-05-23 14:24:45.204 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0191 ms
+2026-05-23 14:24:45.212 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.2282 ms
+2026-05-23 14:24:56.466 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 192.5458 ms
+2026-05-23 14:24:56.513 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.7851 ms
+2026-05-23 14:25:15.213 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0199 ms
+2026-05-23 14:25:15.220 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.0754 ms
+2026-05-23 14:25:26.521 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.1933 ms
+2026-05-23 14:25:26.525 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.2166 ms
+2026-05-23 14:25:38.988 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 170.0871 ms
+2026-05-23 14:25:39.028 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 6.0607 ms
+2026-05-23 14:25:44.735 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0455 ms
+2026-05-23 14:25:44.740 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.5567 ms
+2026-05-23 14:26:09.040 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.8708 ms
+2026-05-23 14:26:09.045 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.8682 ms
+2026-05-23 14:26:17.604 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0185 ms
+2026-05-23 14:26:17.612 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.0049 ms
+2026-05-23 14:26:21.078 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 177.8886 ms
+2026-05-23 14:26:21.117 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.6331 ms
+2026-05-23 14:26:50.724 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0207 ms
+2026-05-23 14:26:50.791 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 61.3442 ms
+2026-05-23 14:26:51.131 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.8714 ms
+2026-05-23 14:26:51.137 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.2556 ms
+2026-05-23 14:27:02.802 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 216.8192 ms
+2026-05-23 14:27:02.845 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 7.1088 ms
+2026-05-23 14:27:23.769 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0184 ms
+2026-05-23 14:27:23.781 +03:00 [INF] HTTP GET /api/v1/devices responded 401 in 7.4093 ms
+2026-05-23 14:27:23.790 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0272 ms
+2026-05-23 14:27:23.829 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 35.2269 ms
+2026-05-23 14:27:23.838 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 1.8941 ms
+2026-05-23 14:27:32.861 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 3.8103 ms
+2026-05-23 14:27:32.866 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.1883 ms
+2026-05-23 14:27:43.938 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 178.4143 ms
+2026-05-23 14:27:43.976 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.4313 ms
+2026-05-23 14:27:54.200 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0181 ms
+2026-05-23 14:27:54.206 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.2483 ms
+2026-05-23 14:28:13.990 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.0453 ms
+2026-05-23 14:28:13.995 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.8730 ms
+2026-05-23 14:28:23.609 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 143.9169 ms
+2026-05-23 14:28:23.647 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.0358 ms
+2026-05-23 14:28:24.287 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0239 ms
+2026-05-23 14:28:24.295 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 4.1326 ms
+2026-05-23 14:28:53.664 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.9998 ms
+2026-05-23 14:28:53.669 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.2794 ms
+2026-05-23 14:28:57.301 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0180 ms
+2026-05-23 14:28:57.308 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.7435 ms
+2026-05-23 14:29:04.711 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 149.7897 ms
+2026-05-23 14:29:04.749 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.6671 ms
+2026-05-23 14:29:26.913 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0185 ms
+2026-05-23 14:29:26.918 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 1.9850 ms
+2026-05-23 14:29:34.770 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.4743 ms
+2026-05-23 14:29:34.775 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.6968 ms
+2026-05-23 14:29:44.275 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 138.6203 ms
+2026-05-23 14:29:44.313 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.4685 ms
+2026-05-23 14:30:00.042 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0172 ms
+2026-05-23 14:30:00.048 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.1434 ms
+2026-05-23 14:30:14.329 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.9406 ms
+2026-05-23 14:30:14.335 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 2.5150 ms
+2026-05-23 14:30:25.401 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 134.9266 ms
+2026-05-23 14:30:25.438 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.7784 ms
+2026-05-23 14:30:33.123 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0240 ms
+2026-05-23 14:30:33.175 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.4798 ms
+2026-05-23 14:30:55.450 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.2381 ms
+2026-05-23 14:30:55.462 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 9.1400 ms
+2026-05-23 14:31:00.340 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0170 ms
+2026-05-23 14:31:00.347 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 2.7395 ms
+2026-05-23 14:31:07.392 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 209.4507 ms
+2026-05-23 14:31:07.433 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 5.4177 ms
+2026-05-23 14:31:09.978 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0241 ms
+2026-05-23 14:31:09.978 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0195 ms
+2026-05-23 14:31:09.980 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0181 ms
+2026-05-23 14:31:09.980 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0190 ms
+2026-05-23 14:31:09.996 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 12.1249 ms
+2026-05-23 14:31:10.016 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 19.0361 ms
+2026-05-23 14:31:10.069 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 80.3116 ms
+2026-05-23 14:31:10.072 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 86.8106 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0143 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0143 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0015 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0081 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0101 ms
+2026-05-23 14:31:13.692 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0077 ms
+2026-05-23 14:31:13.706 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.9179 ms
+2026-05-23 14:31:13.701 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0007 ms
+2026-05-23 14:31:13.704 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.1796 ms
+2026-05-23 14:31:13.699 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 3.5998 ms
+2026-05-23 14:31:13.709 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 3.5354 ms
+2026-05-23 14:31:13.711 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.3407 ms
+2026-05-23 14:31:15.679 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0173 ms
+2026-05-23 14:31:15.679 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0173 ms
+2026-05-23 14:31:15.697 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 4.1264 ms
+2026-05-23 14:31:15.706 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 4.2836 ms
+2026-05-23 14:31:19.024 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0247 ms
+2026-05-23 14:31:19.024 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0074 ms
+2026-05-23 14:31:19.031 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 3.3446 ms
+2026-05-23 14:31:19.033 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 3.1654 ms
+2026-05-23 14:31:27.192 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0196 ms
+2026-05-23 14:31:27.193 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0179 ms
+2026-05-23 14:31:27.225 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 22.9394 ms
+2026-05-23 14:31:27.234 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 23.2955 ms
+2026-05-23 14:31:30.679 +03:00 [INF] HTTP OPTIONS /api/v1/remotesessions responded 204 in 0.0219 ms
+2026-05-23 14:31:30.679 +03:00 [INF] HTTP OPTIONS /api/v1/remotesessions responded 204 in 0.0046 ms
+2026-05-23 14:31:30.720 +03:00 [INF] HTTP GET /api/v1/remotesessions responded 200 in 36.5576 ms
+2026-05-23 14:31:30.720 +03:00 [INF] HTTP GET /api/v1/remotesessions responded 200 in 32.9396 ms
+2026-05-23 14:31:32.156 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0677 ms
+2026-05-23 14:31:32.156 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0163 ms
+2026-05-23 14:31:32.188 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 26.0431 ms
+2026-05-23 14:31:32.188 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 27.8105 ms
+2026-05-23 14:31:37.441 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.9187 ms
+2026-05-23 14:31:37.449 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 3.5012 ms
+2026-05-23 14:31:52.191 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 1166106.2889 ms
+2026-05-23 14:31:52.228 +03:00 [ERR] Failed executing DbCommand (11ms) [Parameters=[@request_MachineId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT w."Id", w."AgentVersion", w."CreatedAt", w."Hostname", w."IpAddress", w."LastSeen", w."MacAddress", w."MachineId", w."OvdId", w."RdpPassword", w."RdpUsername", w."RegionId", w."Status"
+FROM "Workstations" AS w
+WHERE w."MachineId" = @request_MachineId
+LIMIT 1
+2026-05-23 14:31:52.240 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Data.ApplicationDbContext'.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+ ---> System.IO.IOException: Unable to read data from the transport connection: Программа на вашем хост-компьютере разорвала установленное подключение..
+ ---> System.Net.Sockets.SocketException (10053): Программа на вашем хост-компьютере разорвала установленное подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.NetworkStream.ReadAsync(Memory`1 buffer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.<>c.<MoveNextAsync>b__20_0(DbContext _, AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method468(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct)
+   at lambda_method1454(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method89(Closure, Object, HttpContext, IServiceProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+   at System.Threading.Thread.StartCallback()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+ ---> System.IO.IOException: Unable to read data from the transport connection: Программа на вашем хост-компьютере разорвала установленное подключение..
+ ---> System.Net.Sockets.SocketException (10053): Программа на вашем хост-компьютере разорвала установленное подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.NetworkStream.ReadAsync(Memory`1 buffer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.<>c.<MoveNextAsync>b__20_0(DbContext _, AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method468(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct)
+   at lambda_method1454(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method89(Closure, Object, HttpContext, IServiceProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+   at System.Threading.Thread.StartCallback()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-05-23 14:31:52.261 +03:00 [ERR] HTTP POST /api/v1/workstations/shutdown responded 500 in 58.1113 ms
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+ ---> System.IO.IOException: Unable to read data from the transport connection: Программа на вашем хост-компьютере разорвала установленное подключение..
+ ---> System.Net.Sockets.SocketException (10053): Программа на вашем хост-компьютере разорвала установленное подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.NetworkStream.ReadAsync(Memory`1 buffer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.<>c.<MoveNextAsync>b__20_0(DbContext _, AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method468(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct)
+   at lambda_method1454(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method89(Closure, Object, HttpContext, IServiceProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+   at System.Threading.Thread.StartCallback()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-05-23 14:31:52.283 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+ ---> System.IO.IOException: Unable to read data from the transport connection: Программа на вашем хост-компьютере разорвала установленное подключение..
+ ---> System.Net.Sockets.SocketException (10053): Программа на вашем хост-компьютере разорвала установленное подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.CreateException(SocketError error, Boolean forAsyncThrow)
+   at System.Net.Sockets.NetworkStream.ReadAsync(Memory`1 buffer, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.<>c.<MoveNextAsync>b__20_0(DbContext _, AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method468(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct)
+   at lambda_method1454(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeAsync()
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at lambda_method89(Closure, Object, HttpContext, IServiceProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine& stateMachine)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1.AsyncStateMachineBox`1.ExecuteFromThreadPool(Thread threadPoolThread)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+   at System.Threading.Thread.StartCallback()
+--- End of stack trace from previous location ---
+
+   --- End of inner exception stack trace ---
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at Npgsql.Internal.NpgsqlReadBuffer.<Ensure>g__EnsureLong|54_0(NpgsqlReadBuffer buffer, Int32 count, Boolean async, Boolean readingNotifications)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.AgentShutdown(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 311
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-23 20:43:16.196 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-23 20:43:16.196 +03:00 [INF] Служба очистки процессов запущена
+2026-05-23 20:43:27.244 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 217.2252 ms
+2026-05-23 20:43:27.320 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 32.1806 ms
+2026-05-23 20:43:30.678 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 13.2157 ms
+2026-05-23 20:43:31.074 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 262.3352 ms
+2026-05-23 20:43:31.452 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 92.3138 ms
+2026-05-23 20:43:31.513 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 51.4715 ms
+2026-05-23 20:43:32.003 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 9.7483 ms
+2026-05-23 20:43:32.390 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.9686 ms
+2026-05-23 20:43:32.761 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 9.3735 ms
+2026-05-23 20:43:33.105 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 16.6036 ms
+2026-05-23 20:43:33.142 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 29.0127 ms
+2026-05-23 20:43:37.798 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 1.2049 ms
+2026-05-23 20:43:37.798 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.4967 ms
+2026-05-23 20:43:37.798 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 1.1859 ms
+2026-05-23 20:43:37.798 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.8782 ms
+2026-05-23 20:43:37.879 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 73.7943 ms
+2026-05-23 20:43:37.879 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 401 in 69.5287 ms
+2026-05-23 20:43:37.879 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 71.5453 ms
+2026-05-23 20:43:37.879 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 401 in 73.8672 ms
+2026-05-23 20:43:37.893 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0660 ms
+2026-05-23 20:43:38.092 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 192.5851 ms
+2026-05-23 20:43:38.228 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 94.1034 ms
+2026-05-23 20:43:38.295 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 178.3001 ms
+2026-05-23 20:43:38.301 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 184.9485 ms
+2026-05-23 20:43:38.301 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 167.7375 ms
+2026-05-23 20:43:42.140 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0877 ms
+2026-05-23 20:43:42.140 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0876 ms
+2026-05-23 20:43:42.140 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0876 ms
+2026-05-23 20:43:42.140 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0310 ms
+2026-05-23 20:43:42.141 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0544 ms
+2026-05-23 20:43:42.141 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0326 ms
+2026-05-23 20:43:42.151 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 6.1055 ms
+2026-05-23 20:43:42.156 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 5.3223 ms
+2026-05-23 20:43:42.165 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.8320 ms
+2026-05-23 20:43:42.166 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.3019 ms
+2026-05-23 20:43:42.203 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 53.9611 ms
+2026-05-23 20:43:42.203 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 55.5277 ms
+2026-05-23 20:43:45.609 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 204 in 0.1107 ms
+2026-05-23 20:43:45.682 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 14988.2071 ms
+2026-05-23 20:43:45.707 +03:00 [INF] HTTP POST /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 200 in 91.9753 ms
+2026-05-23 20:44:38.799 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1712 ms
+2026-05-23 20:44:38.804 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0905 ms
+2026-05-23 20:44:38.812 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.8678 ms
+2026-05-23 20:44:38.818 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 5.1032 ms
+2026-05-23 20:44:43.126 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/start-agent responded 204 in 0.1026 ms
+2026-05-23 20:44:43.143 +03:00 [WRN] Неверный MAC-адрес: 00155D612876
+2026-05-23 20:44:43.146 +03:00 [ERR] HTTP POST /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/start-agent responded 500 in 16.5027 ms
+2026-05-23 20:45:10.165 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1495 ms
+2026-05-23 20:45:10.171 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0381 ms
+2026-05-23 20:45:41.202 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.2059 ms
+2026-05-23 20:45:41.208 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0450 ms
+2026-05-23 20:46:11.951 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0521 ms
+2026-05-23 20:46:11.962 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.0523 ms
+2026-05-23 20:46:44.897 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0591 ms
+2026-05-23 20:46:44.906 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.6386 ms
+2026-05-23 20:47:17.855 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0664 ms
+2026-05-23 20:47:17.863 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0882 ms
+2026-05-23 20:47:48.160 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1706 ms
+2026-05-23 20:47:48.168 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.0893 ms
+2026-05-23 20:48:21.124 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0718 ms
+2026-05-23 20:48:21.135 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 6.2602 ms
+2026-05-23 20:48:51.204 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0500 ms
+2026-05-23 20:48:51.213 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.9675 ms
+2026-05-23 20:49:24.134 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1466 ms
+2026-05-23 20:49:24.144 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.8078 ms
+2026-05-23 20:49:57.082 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0344 ms
+2026-05-23 20:49:57.091 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.9145 ms
+2026-05-23 20:50:30.042 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0366 ms
+2026-05-23 20:50:30.050 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.3465 ms
+2026-05-23 20:51:02.984 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0298 ms
+2026-05-23 20:51:02.992 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.3948 ms
+2026-05-23 20:51:33.746 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0327 ms
+2026-05-23 20:51:33.753 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7903 ms
+2026-05-23 20:52:06.582 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0320 ms
+2026-05-23 20:52:06.589 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.3359 ms
+2026-05-23 20:52:39.535 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0302 ms
+2026-05-23 20:52:39.541 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.8602 ms
+2026-05-23 20:53:12.481 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0334 ms
+2026-05-23 20:53:12.487 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.9820 ms
+2026-05-23 20:53:43.022 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0440 ms
+2026-05-23 20:53:43.103 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 73.2957 ms
+2026-05-23 20:54:15.982 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0307 ms
+2026-05-23 20:54:15.988 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0940 ms
+2026-05-23 20:54:46.447 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0335 ms
+2026-05-23 20:54:46.454 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.9369 ms
+2026-05-23 20:55:16.505 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0315 ms
+2026-05-23 20:55:16.511 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.4548 ms
+2026-05-23 20:55:47.384 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1305 ms
+2026-05-23 20:55:47.395 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0064 ms
+2026-05-23 20:56:17.392 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0343 ms
+2026-05-23 20:56:17.397 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.9296 ms
+2026-05-23 20:56:50.221 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0202 ms
+2026-05-23 20:56:50.228 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.8218 ms
+2026-05-23 20:57:20.232 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0245 ms
+2026-05-23 20:57:20.238 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7812 ms
+2026-05-23 20:57:54.348 +03:00 [INF] Служба очистки процессов запущена
+2026-05-23 20:57:54.348 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-23 20:57:58.293 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 173.8889 ms
+2026-05-23 20:57:58.344 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 16.7104 ms
+2026-05-23 20:57:59.969 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 7.2255 ms
+2026-05-23 20:58:00.328 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 227.1514 ms
+2026-05-23 20:58:00.548 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 77.5253 ms
+2026-05-23 20:58:00.593 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 38.5258 ms
+2026-05-23 20:58:00.947 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.8134 ms
+2026-05-23 20:58:01.240 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.4103 ms
+2026-05-23 20:58:01.545 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 7.2324 ms
+2026-05-23 20:58:01.839 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 17.1836 ms
+2026-05-23 20:58:01.881 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 20.3809 ms
+2026-05-23 20:58:11.627 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 691.8684 ms
+2026-05-23 20:58:11.734 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 60.9308 ms
+2026-05-23 20:58:48.637 +03:00 [INF] Служба очистки процессов запущена
+2026-05-23 20:58:48.637 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-23 20:58:54.751 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 207.1351 ms
+2026-05-23 20:58:54.833 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 31.1000 ms
+2026-05-23 20:58:57.312 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 14.2286 ms
+2026-05-23 20:58:57.823 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 351.7473 ms
+2026-05-23 20:58:58.138 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 65.9790 ms
+2026-05-23 20:58:58.184 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 39.5517 ms
+2026-05-23 20:58:58.597 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 10.9192 ms
+2026-05-23 20:58:58.969 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 7.9414 ms
+2026-05-23 20:58:59.360 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 9.5393 ms
+2026-05-23 20:58:59.723 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 17.8885 ms
+2026-05-23 20:58:59.771 +03:00 [INF] HTTP GET /api/v1/devices/policies/a21b4c9835ccf280b1926c12145f4a00 responded 200 in 36.2199 ms
+2026-05-23 20:59:06.131 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 1.2765 ms
+2026-05-23 20:59:06.131 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.9588 ms
+2026-05-23 20:59:06.131 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0895 ms
+2026-05-23 20:59:06.132 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0478 ms
+2026-05-23 20:59:06.218 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 401 in 74.5882 ms
+2026-05-23 20:59:06.218 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 401 in 70.3666 ms
+2026-05-23 20:59:06.218 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 77.9507 ms
+2026-05-23 20:59:06.218 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 78.3647 ms
+2026-05-23 20:59:06.227 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0678 ms
+2026-05-23 20:59:06.420 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 182.9741 ms
+2026-05-23 20:59:06.528 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 96.5157 ms
+2026-05-23 20:59:06.589 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 155.0163 ms
+2026-05-23 20:59:06.593 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 160.6450 ms
+2026-05-23 20:59:06.593 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 161.2414 ms
+2026-05-23 20:59:08.139 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1547 ms
+2026-05-23 20:59:08.139 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0280 ms
+2026-05-23 20:59:08.139 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0256 ms
+2026-05-23 20:59:08.139 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0336 ms
+2026-05-23 20:59:08.139 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0342 ms
+2026-05-23 20:59:08.140 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0457 ms
+2026-05-23 20:59:08.151 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 4.8291 ms
+2026-05-23 20:59:08.163 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 3.6163 ms
+2026-05-23 20:59:08.172 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 5.3084 ms
+2026-05-23 20:59:08.178 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.9213 ms
+2026-05-23 20:59:08.210 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 57.8382 ms
+2026-05-23 20:59:08.210 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 64.7085 ms
+2026-05-23 20:59:10.936 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 204 in 0.1242 ms
+2026-05-23 20:59:11.001 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 13674.4102 ms
+2026-05-23 20:59:11.029 +03:00 [INF] HTTP POST /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 200 in 86.4125 ms
+2026-05-23 20:59:53.865 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1142 ms
+2026-05-23 20:59:53.865 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1145 ms
+2026-05-23 20:59:53.876 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.7358 ms
+2026-05-23 20:59:53.876 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 5.7963 ms
+2026-05-23 21:00:26.760 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1079 ms
+2026-05-23 21:00:26.769 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.3702 ms
+2026-05-23 21:00:59.702 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.3332 ms
+2026-05-23 21:00:59.712 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.8255 ms
+2026-05-23 21:01:32.658 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0575 ms
+2026-05-23 21:01:32.666 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.3009 ms
+2026-05-23 21:02:05.601 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0583 ms
+2026-05-23 21:02:05.609 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.1498 ms
+2026-05-23 21:02:38.558 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1564 ms
+2026-05-23 21:02:38.566 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.0248 ms
+2026-05-23 21:03:09.081 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.2699 ms
+2026-05-23 21:03:09.089 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.6083 ms
+2026-05-23 21:03:11.309 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 4.3935 ms
+2026-05-23 21:03:11.355 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 3.2737 ms
+2026-05-23 21:03:13.299 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.7505 ms
+2026-05-23 21:03:13.413 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 7.3805 ms
+2026-05-23 21:03:13.731 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 11.2942 ms
+2026-05-23 21:03:13.747 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.8800 ms
+2026-05-23 21:03:14.198 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 10.4626 ms
+2026-05-23 21:03:14.625 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 9.1432 ms
+2026-05-23 21:03:15.027 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 7.7296 ms
+2026-05-23 21:03:21.850 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0618 ms
+2026-05-23 21:03:21.850 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1526 ms
+2026-05-23 21:03:21.852 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0705 ms
+2026-05-23 21:03:21.852 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0316 ms
+2026-05-23 21:03:21.853 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0211 ms
+2026-05-23 21:03:21.853 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0185 ms
+2026-05-23 21:03:21.859 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.1762 ms
+2026-05-23 21:03:21.860 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.5837 ms
+2026-05-23 21:03:21.864 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.2945 ms
+2026-05-23 21:03:21.864 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.2425 ms
+2026-05-23 21:03:21.866 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.4564 ms
+2026-05-23 21:03:21.872 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.3460 ms
+2026-05-23 21:03:24.715 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 204 in 0.0796 ms
+2026-05-23 21:03:24.733 +03:00 [INF] HTTP POST /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/shutdown-agent responded 200 in 12.0739 ms
+2026-05-23 21:03:26.484 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7763 ms
+2026-05-23 21:03:27.493 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 14180.5145 ms
+2026-05-23 21:03:27.516 +03:00 [INF] HTTP POST /api/v1/workstations/shutdown responded 200 in 15.2375 ms
+2026-05-23 21:03:38.048 +03:00 [INF] HTTP OPTIONS /api/v1/devices responded 204 in 0.0328 ms
+2026-05-23 21:03:38.096 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 43.6775 ms
+2026-05-23 21:03:38.103 +03:00 [INF] HTTP GET /api/v1/devices responded 200 in 3.4732 ms
+2026-05-23 21:03:39.020 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.1025 ms
+2026-05-23 21:03:39.053 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 29.3137 ms
+2026-05-23 21:03:39.060 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 4.4290 ms
+2026-05-23 21:03:40.824 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0428 ms
+2026-05-23 21:03:40.831 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0982 ms
+2026-05-23 21:03:40.855 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 26.3681 ms
+2026-05-23 21:03:40.869 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 24.9716 ms
+2026-05-23 21:03:44.392 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0113 ms
+2026-05-23 21:03:44.392 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0423 ms
+2026-05-23 21:03:44.392 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0421 ms
+2026-05-23 21:03:44.393 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0400 ms
+2026-05-23 21:03:44.393 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0202 ms
+2026-05-23 21:03:44.393 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0178 ms
+2026-05-23 21:03:44.400 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.2155 ms
+2026-05-23 21:03:44.400 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.3261 ms
+2026-05-23 21:03:44.403 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.7288 ms
+2026-05-23 21:03:44.406 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 3.5428 ms
+2026-05-23 21:03:44.408 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 2.7449 ms
+2026-05-23 21:03:44.410 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 2.2348 ms
+2026-05-23 21:03:45.266 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0393 ms
+2026-05-23 21:03:45.328 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 58.2817 ms
+2026-05-23 21:03:45.338 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.3647 ms
+2026-05-23 21:04:15.694 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0223 ms
+2026-05-23 21:04:15.711 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 13.3754 ms
+2026-05-23 21:04:46.365 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.1312 ms
+2026-05-23 21:04:46.376 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.4791 ms
+2026-05-23 21:05:16.430 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0307 ms
+2026-05-23 21:05:16.453 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.8833 ms
+2026-05-23 21:05:48.741 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0235 ms
+2026-05-23 21:05:48.753 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.8604 ms
+2026-05-23 21:06:21.354 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0238 ms
+2026-05-23 21:06:21.367 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.4153 ms
+2026-05-23 21:06:54.305 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0251 ms
+2026-05-23 21:06:54.318 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.9105 ms
+2026-05-23 21:07:27.405 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0202 ms
+2026-05-23 21:07:27.420 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.8149 ms
+2026-05-23 21:08:00.518 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0203 ms
+2026-05-23 21:08:00.530 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.9444 ms
+2026-05-23 21:08:33.625 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0210 ms
+2026-05-23 21:08:33.639 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.4308 ms
+2026-05-23 21:09:06.737 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0310 ms
+2026-05-23 21:09:06.822 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 79.5920 ms
+2026-05-23 21:09:39.853 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0231 ms
+2026-05-23 21:09:39.867 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.4206 ms
+2026-05-23 21:10:12.948 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0214 ms
+2026-05-23 21:10:12.959 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.0561 ms
+2026-05-23 21:10:46.064 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0323 ms
+2026-05-23 21:10:46.080 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.2445 ms
+2026-05-23 21:11:16.945 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0216 ms
+2026-05-23 21:11:16.958 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.0123 ms
+2026-05-23 21:11:49.925 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0211 ms
+2026-05-23 21:11:49.939 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.0682 ms
+2026-05-23 21:12:23.024 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0300 ms
+2026-05-23 21:12:23.035 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.2538 ms
+2026-05-23 21:12:56.134 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0198 ms
+2026-05-23 21:12:56.147 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.8869 ms
+2026-05-23 21:13:26.787 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0248 ms
+2026-05-23 21:13:26.800 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.5279 ms
+2026-05-23 21:13:59.896 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0215 ms
+2026-05-23 21:13:59.907 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.1305 ms
+2026-05-23 21:14:30.540 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0290 ms
+2026-05-23 21:14:30.545 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 401 in 0.6379 ms
+2026-05-23 21:14:30.613 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0198 ms
+2026-05-23 21:14:30.684 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 68.0310 ms
+2026-05-23 21:14:30.704 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 12.7955 ms
+2026-05-23 21:15:03.640 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0195 ms
+2026-05-23 21:15:03.652 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.4672 ms
+2026-05-23 21:15:36.753 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0217 ms
+2026-05-23 21:15:36.765 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.7918 ms
+2026-05-23 21:16:09.868 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0215 ms
+2026-05-23 21:16:09.879 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.2821 ms
+2026-05-23 21:16:39.892 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0212 ms
+2026-05-23 21:16:39.905 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.8394 ms
+2026-05-23 21:17:12.885 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0245 ms
+2026-05-23 21:17:12.899 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.4626 ms
+2026-05-23 21:17:45.999 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0213 ms
+2026-05-23 21:17:46.010 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.0685 ms
+2026-05-23 21:18:18.995 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0198 ms
+2026-05-23 21:18:19.010 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.8212 ms
+2026-05-23 21:18:52.108 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0388 ms
+2026-05-23 21:18:52.122 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.5716 ms
+2026-05-23 21:19:25.216 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0209 ms
+2026-05-23 21:19:25.231 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.9030 ms
+2026-05-23 21:19:58.321 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0201 ms
+2026-05-23 21:19:58.338 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 12.9244 ms
+2026-05-23 21:20:31.428 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0310 ms
+2026-05-23 21:20:31.440 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.2839 ms
+2026-05-23 21:21:01.924 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0231 ms
+2026-05-23 21:21:01.935 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.1039 ms
+2026-05-23 21:21:35.032 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0498 ms
+2026-05-23 21:21:35.044 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.6439 ms
+2026-05-23 21:22:08.138 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0158 ms
+2026-05-23 21:22:08.149 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.4912 ms
+2026-05-23 21:22:38.575 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0195 ms
+2026-05-23 21:22:38.590 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.8633 ms
+2026-05-23 21:23:11.684 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0207 ms
+2026-05-23 21:23:11.696 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.2206 ms
+2026-05-23 21:23:44.783 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0186 ms
+2026-05-23 21:23:44.794 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.2457 ms
+2026-05-23 21:24:17.908 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0211 ms
+2026-05-23 21:24:17.921 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.5880 ms
+2026-05-23 21:24:51.002 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0160 ms
+2026-05-23 21:24:51.082 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 75.3837 ms
+2026-05-23 21:25:24.109 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0291 ms
+2026-05-23 21:25:24.122 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.8746 ms
+2026-05-23 21:25:57.230 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0198 ms
+2026-05-23 21:25:57.242 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.1910 ms
+2026-05-23 21:26:30.564 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0368 ms
+2026-05-23 21:26:30.577 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.7397 ms
+2026-05-23 21:27:01.028 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0198 ms
+2026-05-23 21:27:01.038 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.4918 ms
+2026-05-23 21:27:34.136 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0213 ms
+2026-05-23 21:27:34.156 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 17.5135 ms
+2026-05-23 21:28:04.875 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0207 ms
+2026-05-23 21:28:04.888 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.5968 ms
+2026-05-23 21:28:37.999 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0186 ms
+2026-05-23 21:28:38.012 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.0156 ms
+2026-05-23 21:29:11.144 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0189 ms
+2026-05-23 21:29:11.155 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.5001 ms
+2026-05-23 21:29:44.280 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0215 ms
+2026-05-23 21:29:44.285 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 401 in 0.4190 ms
+2026-05-23 21:29:44.345 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0156 ms
+2026-05-23 21:29:44.356 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 9.5728 ms
+2026-05-23 21:29:44.372 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.2535 ms
+2026-05-23 21:30:17.400 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0216 ms
+2026-05-23 21:30:17.485 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 81.3918 ms
+2026-05-23 21:30:47.542 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0202 ms
+2026-05-23 21:30:47.552 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.8254 ms
+2026-05-23 21:31:20.664 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0432 ms
+2026-05-23 21:31:20.678 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.0021 ms
+2026-05-23 21:31:53.775 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0712 ms
+2026-05-23 21:31:53.785 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.3377 ms
+2026-05-23 21:32:26.880 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0248 ms
+2026-05-23 21:32:26.894 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.0353 ms
+2026-05-23 21:32:59.984 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0282 ms
+2026-05-23 21:32:59.999 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 12.0712 ms
+2026-05-23 21:33:30.309 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0160 ms
+2026-05-23 21:33:30.318 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.1811 ms
+2026-05-23 21:34:03.430 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0227 ms
+2026-05-23 21:34:03.441 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.4826 ms
+2026-05-23 21:34:34.045 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0227 ms
+2026-05-23 21:34:34.056 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.1157 ms
+2026-05-23 21:35:07.143 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0169 ms
+2026-05-23 21:35:07.158 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.6643 ms
+2026-05-23 21:35:40.257 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0170 ms
+2026-05-23 21:35:40.330 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 70.7725 ms
+2026-05-23 21:36:13.373 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0194 ms
+2026-05-23 21:36:13.387 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.3360 ms
+2026-05-23 21:36:43.843 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0204 ms
+2026-05-23 21:36:43.854 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.3239 ms
+2026-05-23 21:37:16.959 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0181 ms
+2026-05-23 21:37:16.968 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.6087 ms
+2026-05-23 21:37:50.075 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0190 ms
+2026-05-23 21:37:50.086 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.5668 ms
+2026-05-23 21:38:23.189 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0202 ms
+2026-05-23 21:38:23.199 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.3423 ms
+2026-05-23 21:38:53.191 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0212 ms
+2026-05-23 21:38:53.205 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.9720 ms
+2026-05-23 21:39:26.178 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0209 ms
+2026-05-23 21:39:26.188 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 6.2282 ms
+2026-05-23 21:39:59.329 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0195 ms
+2026-05-23 21:39:59.340 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.2750 ms
+2026-05-23 21:40:32.400 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0243 ms
+2026-05-23 21:40:32.412 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.6391 ms
+2026-05-23 21:41:05.500 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0283 ms
+2026-05-23 21:41:05.517 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 13.9231 ms
+2026-05-23 21:41:38.610 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0224 ms
+2026-05-23 21:41:38.622 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.2524 ms
+2026-05-23 21:42:11.725 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0193 ms
+2026-05-23 21:42:11.739 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.2179 ms
+2026-05-23 21:42:42.455 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0213 ms
+2026-05-23 21:42:42.469 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.4238 ms
+2026-05-23 21:43:15.584 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0156 ms
+2026-05-23 21:43:15.602 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 13.8921 ms
+2026-05-23 21:43:46.132 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0215 ms
+2026-05-23 21:43:46.145 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 9.7873 ms
+2026-05-23 21:44:16.134 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0190 ms
+2026-05-23 21:44:16.144 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 7.2970 ms
+2026-05-23 21:44:46.897 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0207 ms
+2026-05-23 21:44:46.901 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 401 in 0.2610 ms
+2026-05-23 21:44:46.963 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0174 ms
+2026-05-23 21:44:46.973 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 6.7944 ms
+2026-05-23 21:44:46.983 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 5.3477 ms
+2026-05-23 21:45:16.908 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0219 ms
+2026-05-23 21:45:16.922 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 10.6468 ms
+2026-05-23 21:45:47.640 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0259 ms
+2026-05-23 21:45:47.653 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.3432 ms
+2026-05-23 21:46:17.639 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0198 ms
+2026-05-23 21:46:17.712 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 69.9193 ms
+2026-05-23 21:46:48.478 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 204 in 0.0208 ms
+2026-05-23 21:46:48.489 +03:00 [INF] HTTP GET /api/v1/workstations/6b3241cf-d6c7-4105-957d-fa4940c19ee3/details responded 200 in 8.1042 ms

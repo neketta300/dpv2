@@ -1,0 +1,13 @@
+C:\DP_KIMI\backend\src\Application\Application.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень) [C:\DP_KIMI\backend\src\Api\Api.csproj]
+C:\DP_KIMI\backend\src\Infrastructure\Infrastructure.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень) [C:\DP_KIMI\backend\src\Api\Api.csproj]
+C:\DP_KIMI\backend\src\Api\Api.csproj : warning NU1510: PackageReference Microsoft.AspNetCore.SignalR не будет урезано. Рассмотрите возможность удаления этого пакета из зависимостей, так как он, вероятно, не требуется.
+C:\DP_KIMI\backend\src\Api\Api.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)
+C:\DP_KIMI\backend\src\Api\Api.csproj : warning NU1510: PackageReference Microsoft.AspNetCore.SignalR не будет урезано. Рассмотрите возможность удаления этого пакета из зависимостей, так как он, вероятно, не требуется.
+C:\DP_KIMI\backend\src\Api\Api.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)
+C:\DP_KIMI\backend\src\Application\Application.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)
+C:\DP_KIMI\backend\src\Infrastructure\Infrastructure.csproj : warning NU1903: У пакета "AutoMapper" 12.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)
+[14:44:20 INF] HTTP GET /api/v1/health responded 200 in 45.6621 ms
+[14:44:26 INF] HTTP GET /api/v1/health responded 200 in 1.3524 ms
+[14:44:33 INF] HTTP GET /swagger/index.html responded 404 in 0.3469 ms
+[14:44:39 INF] HTTP GET /swagger/index.html responded 404 in 0.0580 ms
+[14:44:45 INF] HTTP GET /swagger/v1/swagger.json responded 404 in 0.0424 ms

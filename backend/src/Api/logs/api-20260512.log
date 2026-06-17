@@ -1,0 +1,601 @@
+2026-05-12 08:49:41.928 +03:00 [INF] Process cleanup service started
+2026-05-12 08:49:41.928 +03:00 [INF] Workstation status service started
+2026-05-12 08:49:42.125 +03:00 [INF] Marked 1 workstations as offline
+2026-05-12 09:07:20.080 +03:00 [INF] Служба очистки процессов запущена
+2026-05-12 09:07:20.080 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-12 09:07:20.123 +03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://[::1]:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+ ---> System.Net.Sockets.SocketException (10048): Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-12 09:07:20.148 +03:00 [ERR] Ошибка очистки процессов
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 30
+2026-05-12 09:07:20.151 +03:00 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-12 09:07:20.152 +03:00 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-12 09:11:18.024 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-12 09:11:18.024 +03:00 [INF] Служба очистки процессов запущена
+2026-05-12 09:11:18.066 +03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://[::1]:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+ ---> System.Net.Sockets.SocketException (10048): Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-12 09:12:29.984 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.
+2026-05-12 09:17:42.744 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-12 09:17:42.744 +03:00 [INF] Служба очистки процессов запущена
+2026-05-12 09:17:42.922 +03:00 [INF] 1 рабочих станций переведено в офлайн
+2026-05-12 09:18:10.247 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 66.3071 ms
+2026-05-12 09:20:17.377 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 11.5926 ms
+2026-05-12 09:20:17.647 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 120.4522 ms
+2026-05-12 09:20:17.682 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 27.8064 ms
+2026-05-12 09:20:17.735 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 47.5012 ms
+2026-05-12 09:20:25.328 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 684.6654 ms
+2026-05-12 09:20:25.552 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 130.2951 ms
+2026-05-12 09:20:55.578 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 9.0711 ms
+2026-05-12 09:20:55.586 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 5.0910 ms
+2026-05-12 09:21:03.116 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 49.1820 ms
+2026-05-12 09:21:03.271 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 68.4996 ms
+2026-05-12 09:21:33.281 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.6038 ms
+2026-05-12 09:21:33.286 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.2177 ms
+2026-05-12 09:21:38.887 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 8.9309 ms
+2026-05-12 09:21:38.955 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 32.3102 ms
+2026-05-12 09:21:45.732 +03:00 [INF] HTTP POST /api/v1/auth/login responded 200 in 301.1515 ms
+2026-05-12 09:21:45.843 +03:00 [ERR] HTTP GET /api/v1/workstations responded 500 in 82.1666 ms
+System.Text.Json.JsonException: A possible object cycle was detected. This can either be due to a cycle or if the object depth is larger than the maximum allowed depth of 32. Consider using ReferenceHandler.Preserve on JsonSerializerOptions to support cycles. Path: $.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Id.
+   at System.Text.Json.ThrowHelper.ThrowJsonException_SerializerCycleDetected(Int32 maxDepth)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.ListOfTConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.WriteCore(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-05-12 09:21:45.853 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Text.Json.JsonException: A possible object cycle was detected. This can either be due to a cycle or if the object depth is larger than the maximum allowed depth of 32. Consider using ReferenceHandler.Preserve on JsonSerializerOptions to support cycles. Path: $.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Region.Workstations.Id.
+   at System.Text.Json.ThrowHelper.ThrowJsonException_SerializerCycleDetected(Int32 maxDepth)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.IEnumerableDefaultConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.GetMemberAndWriteJson(Object obj, WriteStack& state, Utf8JsonWriter writer)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Converters.ListOfTConverter`2.OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.WriteCore(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-12 09:22:08.965 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.9368 ms
+2026-05-12 09:22:08.969 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.1346 ms
+2026-05-12 09:22:15.560 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 25.7876 ms
+2026-05-12 09:22:15.692 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 75.7285 ms
+2026-05-12 09:22:45.711 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.6906 ms
+2026-05-12 09:22:45.715 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 2.8167 ms
+2026-05-12 09:22:53.567 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 23.7402 ms
+2026-05-12 09:22:53.722 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 53.8332 ms
+2026-05-12 09:23:23.745 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 15.2331 ms
+2026-05-12 09:23:23.750 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.0506 ms
+2026-05-12 09:23:29.122 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 6.9118 ms
+2026-05-12 09:23:29.196 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 35.8740 ms
+2026-05-12 09:23:59.215 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.9664 ms
+2026-05-12 09:23:59.220 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.2261 ms
+2026-05-12 09:24:06.838 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 22.2316 ms
+2026-05-12 09:24:06.922 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 44.7310 ms
+2026-05-12 09:25:38.413 +03:00 [INF] Служба очистки процессов запущена
+2026-05-12 09:25:38.413 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-05-12 09:25:39.175 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 173.6432 ms
+2026-05-12 09:25:47.804 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 250.6155 ms
+2026-05-12 09:25:47.955 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 107.6147 ms
+2026-05-12 09:26:13.872 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 6.7918 ms
+2026-05-12 09:26:17.990 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 19.2618 ms
+2026-05-12 09:26:17.997 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 5.8076 ms
+2026-05-12 09:26:27.298 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 35.2000 ms
+2026-05-12 09:26:27.418 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 74.7326 ms
+2026-05-12 09:26:57.434 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.7985 ms
+2026-05-12 09:26:57.438 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.0146 ms
+2026-05-12 09:27:08.061 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 20.6349 ms
+2026-05-12 09:27:08.205 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 80.8556 ms
+2026-05-12 09:27:38.226 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.8337 ms
+2026-05-12 09:27:38.231 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.7155 ms
+2026-05-12 09:27:49.724 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 16.9253 ms
+2026-05-12 09:27:49.886 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 85.2500 ms
+2026-05-12 09:28:19.903 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.0423 ms
+2026-05-12 09:28:19.907 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.7571 ms
+2026-05-12 09:28:31.277 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 68.5225 ms
+2026-05-12 09:29:01.304 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.1721 ms
+2026-05-12 09:29:01.309 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.6676 ms
+2026-05-12 09:29:12.959 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 24.9165 ms
+2026-05-12 09:29:13.153 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 110.9764 ms
+2026-05-12 09:29:43.172 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.7846 ms
+2026-05-12 09:29:43.180 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 5.3921 ms
+2026-05-12 09:29:54.023 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 21.5615 ms
+2026-05-12 09:29:54.172 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 90.4258 ms
+2026-05-12 09:30:24.195 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.0631 ms
+2026-05-12 09:30:24.202 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 6.2651 ms
+2026-05-12 09:30:35.542 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 14.6253 ms
+2026-05-12 09:30:35.712 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 93.3312 ms
+2026-05-12 09:31:05.732 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 9.6989 ms
+2026-05-12 09:31:05.737 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.0836 ms
+2026-05-12 09:31:19.873 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 53.1288 ms
+2026-05-12 09:31:20.066 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 98.2936 ms
+2026-05-12 09:31:50.091 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.3893 ms
+2026-05-12 09:31:50.096 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.8382 ms
+2026-05-12 09:31:55.047 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 3.0206 ms
+2026-05-12 09:31:55.172 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 121.8692 ms
+2026-05-12 09:31:55.178 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 401 in 1.8168 ms
+2026-05-12 09:31:55.224 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.1220 ms
+2026-05-12 09:31:55.349 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 401 in 119.3125 ms
+2026-05-12 09:32:06.923 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 18.9760 ms
+2026-05-12 09:32:07.074 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 56.8506 ms
+2026-05-12 09:32:15.346 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 6.8368 ms
+2026-05-12 09:32:15.541 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 35.6209 ms
+2026-05-12 09:32:15.553 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7469 ms
+2026-05-12 09:32:15.562 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.8649 ms
+2026-05-12 09:32:30.996 +03:00 [INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 0.1322 ms
+2026-05-12 09:32:31.811 +03:00 [INF] HTTP POST /api/v1/auth/login responded 200 in 810.0957 ms
+2026-05-12 09:32:31.846 +03:00 [INF] HTTP OPTIONS /hubs/notifications/negotiate responded 204 in 0.1036 ms
+2026-05-12 09:32:31.870 +03:00 [INF] HTTP POST /hubs/notifications/negotiate responded 200 in 17.4067 ms
+2026-05-12 09:32:31.908 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0818 ms
+2026-05-12 09:32:31.909 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0794 ms
+2026-05-12 09:32:32.011 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 98.0855 ms
+2026-05-12 09:32:32.040 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 128.3554 ms
+2026-05-12 09:32:35.030 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0950 ms
+2026-05-12 09:32:35.108 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 75.0455 ms
+2026-05-12 09:32:35.125 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 13.1461 ms
+2026-05-12 09:32:35.565 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 701.7330 ms
+2026-05-12 09:32:35.786 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 119.3863 ms
+2026-05-12 09:32:37.082 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.6938 ms
+2026-05-12 09:32:37.087 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.3818 ms
+2026-05-12 09:32:52.975 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 93.5423 ms
+2026-05-12 09:32:53.113 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 73.3476 ms
+2026-05-12 09:33:05.648 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1898 ms
+2026-05-12 09:33:05.656 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.5800 ms
+2026-05-12 09:33:05.801 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.7633 ms
+2026-05-12 09:33:05.808 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.4745 ms
+2026-05-12 09:33:23.127 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.1871 ms
+2026-05-12 09:33:23.131 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.0784 ms
+2026-05-12 09:33:23.489 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 13.4461 ms
+2026-05-12 09:33:23.659 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 96.5936 ms
+2026-05-12 09:33:31.813 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6/shutdown-agent responded 204 in 0.1646 ms
+2026-05-12 09:33:31.844 +03:00 [INF] HTTP POST /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6/shutdown-agent responded 200 in 28.0796 ms
+2026-05-12 09:33:31.892 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 76524.7931 ms
+2026-05-12 09:33:35.748 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1504 ms
+2026-05-12 09:33:35.756 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.6401 ms
+2026-05-12 09:33:38.880 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 23.2330 ms
+2026-05-12 09:33:38.991 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 55.5210 ms
+2026-05-12 09:33:48.499 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.2919 ms
+2026-05-12 09:33:48.500 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.1455 ms
+2026-05-12 09:33:48.559 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 46.6067 ms
+2026-05-12 09:33:48.559 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 46.2597 ms
+2026-05-12 09:33:49.330 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1984 ms
+2026-05-12 09:33:49.331 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0657 ms
+2026-05-12 09:33:49.338 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.8477 ms
+2026-05-12 09:33:49.338 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.3727 ms
+2026-05-12 09:33:58.824 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.2645 ms
+2026-05-12 09:33:58.996 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 6.5601 ms
+2026-05-12 09:33:59.010 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.0821 ms
+2026-05-12 09:33:59.018 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.9509 ms
+2026-05-12 09:34:09.312 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6/shutdown-agent responded 204 in 0.2065 ms
+2026-05-12 09:34:09.324 +03:00 [INF] HTTP POST /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6/shutdown-agent responded 200 in 7.5896 ms
+2026-05-12 09:34:09.359 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 10510.4779 ms
+2026-05-12 09:34:19.250 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1952 ms
+2026-05-12 09:34:19.257 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.0863 ms
+2026-05-12 09:34:31.049 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.1952 ms
+2026-05-12 09:34:31.049 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0766 ms
+2026-05-12 09:34:31.064 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 4.1775 ms
+2026-05-12 09:34:31.064 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 4.2780 ms
+2026-05-12 09:34:32.315 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.2244 ms
+2026-05-12 09:34:32.499 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 6.2016 ms
+2026-05-12 09:34:32.514 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.5804 ms
+2026-05-12 09:34:32.522 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 4.1510 ms
+2026-05-12 09:34:45.580 +03:00 [INF] HTTP GET /hubs/notifications responded 101 in 133657.6174 ms
+2026-05-12 09:34:45.593 +03:00 [INF] HTTP OPTIONS /hubs/notifications/negotiate responded 204 in 0.0495 ms
+2026-05-12 09:34:45.595 +03:00 [INF] HTTP POST /hubs/notifications/negotiate responded 200 in 0.4319 ms
+2026-05-12 09:34:47.713 +03:00 [INF] HTTP GET /hubs/notifications responded 101 in 2107.9294 ms
+2026-05-12 09:34:48.540 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0949 ms
+2026-05-12 09:34:48.540 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0187 ms
+2026-05-12 09:34:48.578 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 3.8028 ms
+2026-05-12 09:34:48.580 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 4.2172 ms
+2026-05-12 09:34:50.961 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 588.2541 ms
+2026-05-12 09:34:51.123 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 83.4576 ms
+2026-05-12 09:34:53.842 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0436 ms
+2026-05-12 09:34:53.853 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0382 ms
+2026-05-12 09:34:53.883 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 5.9972 ms
+2026-05-12 09:34:53.887 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.3238 ms
+2026-05-12 09:35:21.139 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.6302 ms
+2026-05-12 09:35:21.145 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.9845 ms
+2026-05-12 09:35:24.161 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0456 ms
+2026-05-12 09:35:24.168 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.3172 ms
+2026-05-12 09:35:37.458 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 92.3270 ms
+2026-05-12 09:35:54.495 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0339 ms
+2026-05-12 09:35:54.574 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 76.3003 ms
+2026-05-12 09:36:07.476 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.0370 ms
+2026-05-12 09:36:07.481 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.9751 ms
+2026-05-12 09:36:23.391 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 73.8377 ms
+2026-05-12 09:36:27.146 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0310 ms
+2026-05-12 09:36:27.151 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.2621 ms
+2026-05-12 09:36:31.822 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 119484.0565 ms
+2026-05-12 09:36:55.745 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0300 ms
+2026-05-12 09:36:55.750 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.9153 ms
+2026-05-12 09:37:26.546 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0382 ms
+2026-05-12 09:37:26.557 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.0904 ms
+2026-05-12 09:37:28.638 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6 responded 204 in 0.0311 ms
+2026-05-12 09:37:28.691 +03:00 [INF] HTTP DELETE /api/v1/workstations/9f527a1f-3312-41d0-8c2a-ea13ba99b2a6 responded 200 in 49.8944 ms
+2026-05-12 09:37:29.369 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.5928 ms
+2026-05-12 09:37:38.032 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.3028 ms
+2026-05-12 09:37:38.190 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 8.8085 ms
+2026-05-12 09:37:38.203 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.8279 ms
+2026-05-12 09:37:38.210 +03:00 [INF] HTTP GET /api/v1/devices/policies/531b6db4482d7d783571c504398e73ba responded 200 in 3.1598 ms
+2026-05-12 09:37:43.766 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0385 ms
+2026-05-12 09:37:43.767 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0361 ms
+2026-05-12 09:37:43.773 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 4.1094 ms
+2026-05-12 09:37:43.844 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 74.7898 ms
+2026-05-12 09:37:49.026 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/ac8764ac-8989-4eed-a12a-a2fd09d3410a responded 204 in 0.0396 ms
+2026-05-12 09:37:49.041 +03:00 [INF] HTTP DELETE /api/v1/workstations/ac8764ac-8989-4eed-a12a-a2fd09d3410a responded 200 in 13.5920 ms
+2026-05-12 09:37:49.067 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 11012.4732 ms
+2026-05-12 09:37:51.737 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0437 ms
+2026-05-12 09:37:51.743 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7289 ms
+2026-05-12 09:38:15.711 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0228 ms
+2026-05-12 09:38:15.716 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.6691 ms
+2026-05-12 09:38:49.475 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0278 ms
+2026-05-12 09:38:49.482 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.6221 ms
+2026-05-12 09:39:21.185 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0296 ms
+2026-05-12 09:39:21.299 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 104.0965 ms
+2026-05-12 09:39:21.358 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 54.5433 ms
+2026-05-12 09:39:30.068 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0315 ms
+2026-05-12 09:39:30.069 +03:00 [INF] HTTP OPTIONS /api/v1/incidents responded 204 in 0.0362 ms
+2026-05-12 09:39:30.077 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 4.9551 ms
+2026-05-12 09:39:30.078 +03:00 [INF] HTTP GET /api/v1/incidents responded 200 in 5.2163 ms
+2026-05-12 09:39:31.384 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0271 ms
+2026-05-12 09:39:31.385 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0250 ms
+2026-05-12 09:39:31.390 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.6520 ms
+2026-05-12 09:39:31.390 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.5904 ms
+2026-05-12 09:39:32.053 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0174 ms
+2026-05-12 09:39:32.057 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0319 ms
+2026-05-12 09:39:32.067 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.7780 ms
+2026-05-12 09:39:32.068 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 9.0497 ms
+2026-05-12 09:39:38.059 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0188 ms
+2026-05-12 09:39:38.062 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0221 ms
+2026-05-12 09:39:38.103 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 38.6138 ms
+2026-05-12 09:39:38.103 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 40.9179 ms
+2026-05-12 09:40:10.193 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0583 ms
+2026-05-12 09:40:10.204 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 6.9166 ms
+2026-05-12 09:40:43.406 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0345 ms
+2026-05-12 09:40:43.414 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.7083 ms
+2026-05-12 09:41:14.916 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0258 ms
+2026-05-12 09:41:14.998 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 79.1354 ms
+2026-05-12 09:41:44.420 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0269 ms
+2026-05-12 09:41:44.430 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.1053 ms
+2026-05-12 09:42:16.051 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0298 ms
+2026-05-12 09:42:16.061 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 5.1426 ms
+2026-05-12 09:42:47.706 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0277 ms
+2026-05-12 09:42:47.713 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.5590 ms
+2026-05-12 09:43:21.457 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0325 ms
+2026-05-12 09:43:21.465 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.2812 ms
+2026-05-12 09:43:52.499 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0245 ms
+2026-05-12 09:43:52.507 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.6007 ms
+2026-05-12 09:44:22.423 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0417 ms
+2026-05-12 09:44:22.432 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.3111 ms
+2026-05-12 09:44:55.487 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0238 ms
+2026-05-12 09:44:55.494 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.5207 ms
+2026-05-12 09:45:26.730 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0183 ms
+2026-05-12 09:45:26.737 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.0214 ms
+2026-05-12 09:45:56.287 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0261 ms
+2026-05-12 09:45:56.293 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.6681 ms
+2026-05-12 09:46:27.175 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0336 ms
+2026-05-12 09:46:27.271 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 92.0144 ms
+2026-05-12 09:47:00.934 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0286 ms
+2026-05-12 09:47:00.967 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.2686 ms
+2026-05-12 09:47:31.618 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0538 ms
+2026-05-12 09:47:31.622 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 401 in 0.8019 ms
+2026-05-12 09:47:31.640 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0262 ms
+2026-05-12 09:47:31.663 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 19.4359 ms
+2026-05-12 09:47:31.677 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.3528 ms
+2026-05-12 09:47:59.877 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0245 ms
+2026-05-12 09:47:59.885 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.5257 ms
+2026-05-12 09:48:33.383 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0334 ms
+2026-05-12 09:48:33.390 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.1641 ms
+2026-05-12 09:49:03.750 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.2500 ms
+2026-05-12 09:49:03.761 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 5.8126 ms
+2026-05-12 09:49:34.297 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0623 ms
+2026-05-12 09:49:34.306 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.1380 ms
+2026-05-12 09:50:02.083 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0252 ms
+2026-05-12 09:50:02.096 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 9.2566 ms
+2026-05-12 09:50:35.833 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0216 ms
+2026-05-12 09:50:35.840 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.1271 ms
+2026-05-12 09:51:06.742 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0295 ms
+2026-05-12 09:51:06.750 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.4591 ms
+2026-05-12 09:51:40.499 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0386 ms
+2026-05-12 09:51:40.514 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 10.7566 ms
+2026-05-12 09:52:13.320 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0221 ms
+2026-05-12 09:52:13.327 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.5236 ms
+2026-05-12 09:52:44.194 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0204 ms
+2026-05-12 09:52:44.201 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.9227 ms
+2026-05-12 09:53:17.944 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0242 ms
+2026-05-12 09:53:17.951 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.9828 ms
+2026-05-12 09:53:51.707 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0367 ms
+2026-05-12 09:53:51.716 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.8437 ms
+2026-05-12 09:54:22.236 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0296 ms
+2026-05-12 09:54:22.243 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.5857 ms
+2026-05-12 09:54:55.968 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0243 ms
+2026-05-12 09:54:55.976 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.1879 ms
+2026-05-12 09:55:25.744 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0224 ms
+2026-05-12 09:55:25.752 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.7638 ms
+2026-05-12 09:55:59.487 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0302 ms
+2026-05-12 09:55:59.495 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.2198 ms
+2026-05-12 09:56:29.505 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0220 ms
+2026-05-12 09:56:29.513 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 4.1039 ms
+2026-05-12 09:56:59.768 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0279 ms
+2026-05-12 09:56:59.854 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 81.4186 ms
+2026-05-12 09:57:33.523 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0250 ms
+2026-05-12 09:57:33.530 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.5447 ms
+2026-05-12 09:58:05.031 +03:00 [INF] HTTP OPTIONS /api/v1/auditlogs responded 204 in 0.0300 ms
+2026-05-12 09:58:05.037 +03:00 [INF] HTTP GET /api/v1/auditlogs responded 200 in 3.2985 ms

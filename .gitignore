@@ -1,0 +1,15 @@
+# Игнорировать исполняемые файлы
+*.exe
+*.dll
+*.pdb
+*.user
+# Игнорировать папки сборки .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+dist/
+dist_new/
+publish/
+*.suo
+*.useroscache

@@ -1,0 +1,18 @@
+2026-05-10 13:11:26.943 +03:00 [INF] Process cleanup service started
+2026-05-10 13:13:04.586 +03:00 [INF] HTTP POST /hubs/notifications/negotiate responded 401 in 30.9172 ms
+2026-05-10 13:13:04.908 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 260.6130 ms
+2026-05-10 13:13:04.941 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 22.0881 ms
+2026-05-10 13:13:04.975 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 27.3342 ms
+2026-05-10 13:13:16.788 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 548.0145 ms
+2026-05-10 13:13:16.946 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 98.4865 ms
+2026-05-10 13:13:46.958 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.1092 ms
+2026-05-10 13:13:46.969 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 5.6197 ms
+2026-05-10 13:13:59.567 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 94.8255 ms
+2026-05-10 13:13:59.716 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 61.6791 ms
+2026-05-10 13:14:29.737 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.5705 ms
+2026-05-10 13:14:29.742 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 3.8242 ms
+2026-05-10 13:14:39.646 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 43.2020 ms
+2026-05-10 13:15:09.667 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7822 ms
+2026-05-10 13:15:09.673 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 3.4415 ms
+2026-05-10 13:15:21.409 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 21.2321 ms
+2026-05-10 13:15:21.544 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 58.5421 ms

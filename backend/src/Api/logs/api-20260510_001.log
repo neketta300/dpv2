@@ -1,0 +1,247 @@
+2026-05-10 13:11:53.766 +03:00 [INF] Process cleanup service started
+2026-05-10 13:11:53.805 +03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5050: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+ ---> System.Net.Sockets.SocketException (10048): Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-10 13:11:53.841 +03:00 [ERR] Process cleanup failed
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 30
+2026-05-10 13:11:53.847 +03:00 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-10 13:11:53.850 +03:00 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-10 13:12:01.775 +03:00 [INF] Process cleanup service started
+2026-05-10 13:43:35.970 +03:00 [INF] Process cleanup service started
+2026-05-10 13:44:04.052 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 38.7591 ms
+2026-05-10 13:44:04.511 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 253.8722 ms
+2026-05-10 13:44:04.538 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 17.0094 ms
+2026-05-10 13:44:04.590 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 30.4918 ms
+2026-05-10 13:44:17.746 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 574.4419 ms
+2026-05-10 13:44:17.885 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 90.1435 ms
+2026-05-10 13:44:47.910 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.6074 ms
+2026-05-10 13:44:47.929 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 4.5939 ms
+2026-05-10 13:45:01.378 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 89.1066 ms
+2026-05-10 13:45:01.564 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 94.7331 ms
+2026-05-10 13:45:31.586 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.1388 ms
+2026-05-10 13:45:31.597 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 2.9571 ms
+2026-05-10 13:45:43.386 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 9.5435 ms
+2026-05-10 13:45:43.514 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 45.3074 ms
+2026-05-10 13:46:13.528 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.7879 ms
+2026-05-10 13:46:13.534 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 2.6105 ms
+2026-05-10 13:46:25.566 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 53.7248 ms
+2026-05-10 13:46:55.577 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.2447 ms
+2026-05-10 13:46:55.592 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 3.3327 ms
+2026-05-10 13:47:07.887 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 15.2926 ms
+2026-05-10 13:47:07.965 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 37.8496 ms
+2026-05-10 13:47:37.978 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.8847 ms
+2026-05-10 13:47:37.993 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 3.4816 ms
+2026-05-10 13:47:50.040 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 8.9886 ms
+2026-05-10 13:47:50.174 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 43.3635 ms
+2026-05-10 13:48:20.187 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 7.6343 ms
+2026-05-10 13:48:20.202 +03:00 [INF] HTTP GET /api/v1/devices/policies/2bd934976957049c3e3349759800a7b1 responded 200 in 2.8171 ms
+2026-05-10 13:48:31.620 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 55.8815 ms
+2026-05-10 13:51:06.214 +03:00 [INF] Process cleanup service started
+2026-05-10 13:51:06.333 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 2.7379 ms
+2026-05-10 13:51:06.616 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 271.3771 ms
+2026-05-10 13:51:15.756 +03:00 [INF] HTTP GET /api/v1/health responded 200 in 9.9365 ms
+2026-05-10 13:51:38.287 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1458 ms
+2026-05-10 13:51:38.298 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 7.8534 ms
+2026-05-10 13:52:08.518 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0843 ms
+2026-05-10 13:52:08.526 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 5.4531 ms
+2026-05-10 13:52:42.256 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0990 ms
+2026-05-10 13:52:42.262 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.6766 ms
+2026-05-10 13:53:12.262 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.2042 ms
+2026-05-10 13:53:12.268 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7221 ms
+2026-05-10 13:53:46.007 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0967 ms
+2026-05-10 13:53:46.013 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0898 ms
+2026-05-10 13:54:16.008 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0732 ms
+2026-05-10 13:54:16.015 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.6218 ms
+2026-05-10 13:54:49.867 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0698 ms
+2026-05-10 13:54:49.873 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.9408 ms
+2026-05-10 13:55:19.835 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0598 ms
+2026-05-10 13:55:19.948 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.7065 ms
+2026-05-10 13:55:53.471 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1541 ms
+2026-05-10 13:55:53.476 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.9007 ms
+2026-05-10 13:56:23.529 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0620 ms
+2026-05-10 13:56:23.615 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 82.9100 ms
+2026-05-10 13:56:53.531 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.1214 ms
+2026-05-10 13:56:53.537 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.7125 ms
+2026-05-10 13:57:25.020 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0494 ms
+2026-05-10 13:57:25.029 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.3837 ms
+2026-05-10 13:57:58.753 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0825 ms
+2026-05-10 13:57:58.759 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.7310 ms
+2026-05-10 13:58:30.557 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0511 ms
+2026-05-10 13:58:30.564 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 5.0362 ms
+2026-05-10 13:59:04.291 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0636 ms
+2026-05-10 13:59:04.296 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.5550 ms
+2026-05-10 13:59:34.291 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0592 ms
+2026-05-10 13:59:34.296 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 3.0358 ms
+2026-05-10 14:00:04.478 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0353 ms
+2026-05-10 14:00:04.485 +03:00 [INF] HTTP GET /api/v1/workstations responded 401 in 4.2214 ms
+2026-05-10 14:00:04.492 +03:00 [INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0341 ms
+2026-05-10 14:00:04.688 +03:00 [INF] HTTP POST /api/v1/auth/refresh responded 200 in 190.5446 ms
+2026-05-10 14:00:04.693 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 1.6204 ms
+2026-05-10 14:00:35.820 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0326 ms
+2026-05-10 14:00:35.825 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.3141 ms
+2026-05-10 14:01:09.524 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0331 ms
+2026-05-10 14:01:09.532 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.6156 ms
+2026-05-10 14:01:14.390 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/89fe8cfa-0c26-4e9c-b4e0-84a77f0d80c2 responded 204 in 0.0392 ms
+2026-05-10 14:01:14.532 +03:00 [INF] HTTP DELETE /api/v1/workstations/89fe8cfa-0c26-4e9c-b4e0-84a77f0d80c2 responded 200 in 137.3857 ms
+2026-05-10 14:01:15.316 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0481 ms
+2026-05-10 14:01:15.323 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.3405 ms
+2026-05-10 14:01:17.348 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/932a2603-f2da-4629-864c-8da93ccfd8ac responded 204 in 0.0471 ms
+2026-05-10 14:01:17.364 +03:00 [INF] HTTP DELETE /api/v1/workstations/932a2603-f2da-4629-864c-8da93ccfd8ac responded 200 in 12.4704 ms
+2026-05-10 14:01:18.287 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 2.3142 ms
+2026-05-10 14:01:19.930 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0359 ms
+2026-05-10 14:01:20.004 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 69.6637 ms
+2026-05-10 14:01:20.016 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 8.8541 ms
+2026-05-10 14:01:28.229 +03:00 [INF] HTTP OPTIONS /api/v1/auth/logout responded 204 in 0.0340 ms
+2026-05-10 14:01:28.365 +03:00 [INF] HTTP POST /api/v1/auth/logout responded 200 in 123.6554 ms
+2026-05-10 14:06:05.463 +03:00 [INF] Process cleanup service started
+2026-05-10 14:06:56.795 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 37.3290 ms
+2026-05-10 14:06:57.347 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 293.1446 ms
+2026-05-10 14:06:57.384 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 26.1143 ms
+2026-05-10 14:06:57.423 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 32.4154 ms
+2026-05-10 14:07:14.924 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 892.7291 ms
+2026-05-10 14:07:15.310 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 169.5622 ms
+2026-05-10 14:07:45.341 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.1633 ms
+2026-05-10 14:07:45.352 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 5.4770 ms
+2026-05-10 14:08:02.835 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 111.6423 ms
+2026-05-10 14:08:02.997 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 71.6793 ms
+2026-05-10 14:08:12.750 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 147.1777 ms
+2026-05-10 14:08:12.750 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 77.5505 ms
+2026-05-10 14:08:12.817 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 199.5581 ms
+2026-05-10 14:08:33.013 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.3453 ms
+2026-05-10 14:08:33.033 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 15.2020 ms
+2026-05-10 14:08:50.178 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 20.7932 ms
+2026-05-10 14:08:50.295 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 40.5499 ms
+2026-05-10 14:09:20.312 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.1642 ms
+2026-05-10 14:09:20.317 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 2.4528 ms
+2026-05-10 14:09:37.590 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 15.9401 ms
+2026-05-10 14:09:37.750 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 69.9204 ms
+2026-05-10 14:10:07.774 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.6509 ms
+2026-05-10 14:10:07.800 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 3.7938 ms
+2026-05-10 14:10:24.576 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 17.0435 ms
+2026-05-10 14:10:24.696 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 41.8615 ms
+2026-05-10 14:10:54.714 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.2746 ms
+2026-05-10 14:10:54.729 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 5.4184 ms
+2026-05-10 14:11:10.211 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 86.5676 ms
+2026-05-10 14:11:10.378 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 64.9134 ms
+2026-05-10 14:11:30.065 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 7.7853 ms
+2026-05-10 14:11:30.068 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 4.0105 ms
+2026-05-10 14:11:30.081 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 3.3139 ms
+2026-05-10 14:11:40.405 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.8806 ms
+2026-05-10 14:11:40.414 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 4.1269 ms
+2026-05-10 14:11:54.167 +03:00 [INF] HTTP GET /hubs/agents responded 101 in 297349.1097 ms
+2026-05-10 14:12:34.118 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 0.3790 ms
+2026-05-10 14:12:34.665 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 7.3733 ms
+2026-05-10 14:12:34.677 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.9126 ms
+2026-05-10 14:12:34.685 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 2.8197 ms
+2026-05-10 14:12:50.244 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 328.1030 ms
+2026-05-10 14:12:50.418 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 60.4270 ms
+2026-05-10 14:13:20.437 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 8.5329 ms
+2026-05-10 14:13:20.478 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 2.7207 ms
+2026-05-10 14:13:34.016 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 25.2533 ms
+2026-05-10 14:13:34.087 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 31.8362 ms
+2026-05-10 14:14:04.103 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.6027 ms
+2026-05-10 14:14:04.125 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 2.8458 ms
+2026-05-10 14:14:18.586 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 16.3674 ms
+2026-05-10 14:14:18.751 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 83.2045 ms
+2026-05-10 14:14:48.765 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 5.1902 ms
+2026-05-10 14:14:48.774 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 3.0673 ms
+2026-05-10 14:15:05.130 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 57.5816 ms
+2026-05-10 14:15:35.147 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 6.1603 ms
+2026-05-10 14:15:35.160 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 3.1555 ms
+2026-05-10 14:15:50.686 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 8.3005 ms
+2026-05-10 14:15:50.831 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 57.9471 ms
+2026-05-10 14:16:20.910 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 70.5655 ms
+2026-05-10 14:16:20.917 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 3.3914 ms
+2026-05-10 14:16:35.842 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 8.4839 ms
+2026-05-10 14:16:35.974 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 45.1025 ms
+2026-05-10 14:17:05.999 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.7278 ms
+2026-05-10 14:17:06.006 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 3.2933 ms
+2026-05-10 14:17:21.760 +03:00 [INF] HTTP POST /api/v1/processes/snapshot responded 200 in 13.2945 ms
+2026-05-10 14:17:21.905 +03:00 [INF] HTTP POST /api/v1/network/snapshot responded 200 in 51.6585 ms
+2026-05-10 14:17:51.924 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 4.6816 ms
+2026-05-10 14:17:51.931 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 2.8950 ms
+2026-05-10 14:25:08.710 +03:00 [INF] Process cleanup service started
+2026-05-10 14:25:08.838 +03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://[::1]:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+ ---> System.Net.Sockets.SocketException (10048): Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-10 14:25:08.863 +03:00 [ERR] Process cleanup failed
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 30
+2026-05-10 14:25:08.878 +03:00 [ERR] BackgroundService failed
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-10 14:25:08.879 +03:00 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Api.Services.ProcessCleanupService.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\backend\src\Api\Services\ProcessCleanupService.cs:line 42
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2026-05-10 15:26:39.878 +03:00 [ERR] An error occurred using the connection to database 'security_monitoring' on server 'tcp://localhost:5432'.

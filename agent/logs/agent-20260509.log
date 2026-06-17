@@ -1,0 +1,198 @@
+2026-05-09 15:14:29.788 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:14:30.571 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:22:15.683 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:22:15.995 +03:00 [INF] SignalR connected
+2026-05-09 15:22:16.089 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:27:46.894 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:27:48.077 +03:00 [INF] USB monitoring started
+2026-05-09 15:27:51.938 +03:00 [INF] SignalR connected
+2026-05-09 15:27:52.495 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:33:25.490 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:33:26.392 +03:00 [INF] USB monitoring started
+2026-05-09 15:33:29.909 +03:00 [INF] SignalR connected
+2026-05-09 15:33:30.545 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:33:30.867 +03:00 [INF] USB restrictions cleared
+2026-05-09 15:33:30.867 +03:00 [INF] USB restrictions cleared (no blocked devices)
+2026-05-09 15:34:00.906 +03:00 [ERR] Failed to apply USB restrictions
+System.UnauthorizedAccessException: Access to the registry key 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Restrictions' is denied.
+   at Microsoft.Win32.RegistryKey.Win32Error(Int32 errorCode, String str)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey, RegistryKeyPermissionCheck permissionCheck, RegistryOptions registryOptions, RegistrySecurity registrySecurity)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey)
+   at Agent.Services.UsbBlockerService.ApplyPolicies(List`1 policies) in C:\DP_KIMI\agent\Services\UsbBlockerService.cs:line 43
+2026-05-09 15:34:30.960 +03:00 [ERR] Failed to apply USB restrictions
+System.UnauthorizedAccessException: Access to the registry key 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Restrictions' is denied.
+   at Microsoft.Win32.RegistryKey.Win32Error(Int32 errorCode, String str)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey, RegistryKeyPermissionCheck permissionCheck, RegistryOptions registryOptions, RegistrySecurity registrySecurity)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey)
+   at Agent.Services.UsbBlockerService.ApplyPolicies(List`1 policies) in C:\DP_KIMI\agent\Services\UsbBlockerService.cs:line 43
+2026-05-09 15:35:00.991 +03:00 [ERR] Failed to apply USB restrictions
+System.UnauthorizedAccessException: Access to the registry key 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Restrictions' is denied.
+   at Microsoft.Win32.RegistryKey.Win32Error(Int32 errorCode, String str)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey, RegistryKeyPermissionCheck permissionCheck, RegistryOptions registryOptions, RegistrySecurity registrySecurity)
+   at Microsoft.Win32.RegistryKey.CreateSubKey(String subkey)
+   at Agent.Services.UsbBlockerService.ApplyPolicies(List`1 policies) in C:\DP_KIMI\agent\Services\UsbBlockerService.cs:line 43
+2026-05-09 15:35:46.076 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:35:46.887 +03:00 [INF] USB monitoring started
+2026-05-09 15:35:47.067 +03:00 [INF] SignalR connected
+2026-05-09 15:35:47.130 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:35:47.233 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:36:17.264 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:36:47.294 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:37:17.324 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:37:47.352 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:38:17.395 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:38:47.531 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:39:17.557 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:39:47.580 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:42:31.919 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:42:32.801 +03:00 [INF] USB monitoring started
+2026-05-09 15:42:33.039 +03:00 [INF] SignalR connected
+2026-05-09 15:42:33.117 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:42:33.226 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:43:03.251 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:43:21.149 +03:00 [WRN] SignalR reconnecting...
+2026-05-09 15:43:37.356 +03:00 [ERR] Heartbeat request failed
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 256
+2026-05-09 15:43:41.473 +03:00 [ERR] Policy sync error
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 145
+2026-05-09 15:43:44.527 +03:00 [INF] SignalR reconnected. ConnectionId: 78bwzB3pAnoXWpNfj-37JA
+2026-05-09 15:44:12.087 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:44:42.134 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:45:12.162 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:45:42.192 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:46:12.214 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:46:42.242 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:47:12.264 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:48:17.155 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:48:18.384 +03:00 [INF] USB monitoring started
+2026-05-09 15:48:22.903 +03:00 [INF] SignalR connected
+2026-05-09 15:48:23.548 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:48:23.759 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:49:11.100 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:49:56.107 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:50:39.801 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:51:24.936 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:53:21.436 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 15:53:22.206 +03:00 [INF] USB monitoring started
+2026-05-09 15:53:22.552 +03:00 [INF] SignalR connected
+2026-05-09 15:53:23.210 +03:00 [INF] Workstation registered successfully
+2026-05-09 15:53:23.366 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:54:09.884 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:54:56.034 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:55:43.525 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:56:29.311 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:57:15.198 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:58:00.800 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:58:46.047 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 15:59:33.105 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:00:45.189 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:01:31.146 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:02:18.354 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:02:19.143 +03:00 [WRN] SignalR reconnecting...
+2026-05-09 16:05:31.671 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 16:05:32.480 +03:00 [INF] USB monitoring started
+2026-05-09 16:05:36.350 +03:00 [INF] SignalR connected
+2026-05-09 16:05:37.164 +03:00 [INF] Workstation registered successfully
+2026-05-09 16:05:37.386 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:06:28.923 +03:00 [WRN] SignalR reconnecting...
+2026-05-09 16:07:48.064 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 16:07:48.812 +03:00 [INF] USB monitoring started
+2026-05-09 16:07:49.138 +03:00 [INF] SignalR connected
+2026-05-09 16:07:50.445 +03:00 [INF] Workstation registered successfully
+2026-05-09 16:07:52.134 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 16:08:45.550 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 18:24:55.133 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 18:24:56.139 +03:00 [INF] USB monitoring started
+2026-05-09 18:24:56.491 +03:00 [INF] SignalR connected
+2026-05-09 18:24:57.078 +03:00 [INF] Workstation registered successfully
+2026-05-09 18:24:57.278 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 18:25:43.932 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 18:26:27.074 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 18:27:13.339 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 18:27:26.508 +03:00 [WRN] SignalR reconnecting...
+2026-05-09 20:32:15.339 +03:00 [INF] OVD Monitoring Agent started. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-05-09 20:32:16.233 +03:00 [INF] USB monitoring started
+2026-05-09 20:32:16.425 +03:00 [ERR] SignalR connection failed
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnection.NegotiateAsync(Uri url, HttpClient httpClient, ILogger logger, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnection.GetNegotiationResponseAsync(Uri uri, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnection.SelectAndStartTransport(TransferFormat transferFormat, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnection.StartAsyncCore(TransferFormat transferFormat, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnection.StartAsync(TransferFormat transferFormat, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnectionFactory.ConnectAsync(EndPoint endPoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.Connections.Client.HttpConnectionFactory.ConnectAsync(EndPoint endPoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.SignalR.Client.HubConnection.StartAsyncCore(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.SignalR.Client.HubConnection.StartAsyncInner(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.SignalR.Client.HubConnection.StartAsync(CancellationToken cancellationToken)
+   at Agent.Worker.ConnectSignalRAsync(String baseUrl, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 199
+2026-05-09 20:32:16.782 +03:00 [INF] Workstation registered successfully
+2026-05-09 20:32:16.869 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:33:00.751 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:33:43.213 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:34:25.994 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:35:07.656 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:35:50.715 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:36:34.286 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:37:15.896 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:37:56.957 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:38:39.895 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:39:20.879 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:40:01.817 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:40:42.955 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:41:24.468 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:42:05.267 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:42:47.762 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:43:30.907 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:44:09.466 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:44:47.745 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:45:26.078 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:46:04.274 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:46:42.595 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:47:21.273 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:47:59.924 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:48:38.118 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:49:15.958 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:49:53.888 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:50:32.381 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:51:10.389 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:51:48.356 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:52:26.609 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:53:04.828 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:53:43.274 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:54:21.951 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:55:00.509 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:55:38.555 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.
+2026-05-09 20:56:17.187 +03:00 [WRN] USB blocking requires administrator privileges. Running without blocking.

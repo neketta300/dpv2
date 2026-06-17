@@ -1,0 +1,543 @@
+2026-05-13 09:37:15.759 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-13 09:37:15.808 +03:00 [INF] Значок в трее запущен
+2026-05-13 09:37:15.915 +03:00 [INF] Значок в трее создан
+2026-05-13 09:37:16.520 +03:00 [INF] Мониторинг USB запущен
+2026-05-13 09:37:17.030 +03:00 [INF] SignalR подключён
+2026-05-13 09:37:17.461 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-13 09:37:17.777 +03:00 [INF] Найдено подключённых USB-устройств: 9 (после дедупликации: 3)
+2026-05-13 09:37:17.849 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-13 09:37:17.851 +03:00 [INF] Обнаружено уже подключённое USB-устройство: USB-устройство ввода
+2026-05-13 09:37:17.854 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:37:18.009 +03:00 [INF] USB-устройство отправлено. Статус: blocked
+2026-05-13 09:37:19.397 +03:00 [INF] Показано уведомление: обнаружено USB USB-устройство ввода
+2026-05-13 09:37:19.404 +03:00 [INF] Устройство добавлено в реестр блокировки: USB\VID_3554&PID_FA09
+2026-05-13 09:37:19.405 +03:00 [INF] Отключение USB устройства VID_3554&PID_FA09...
+2026-05-13 09:37:19.534 +03:00 [WRN] Устройство USB\VID_3554&PID_FA09&MI_01\6&4A00DCD&0&0001 не удалось извлечь, код: 23
+2026-05-13 09:37:19.536 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL04\7&2AB59234&0&0003 не удалось извлечь, код: 23
+2026-05-13 09:37:19.537 +03:00 [WRN] Устройство USB\VID_3554&PID_FA09&MI_00\6&4A00DCD&0&0000 не удалось извлечь, код: 23
+2026-05-13 09:37:20.557 +03:00 [INF] Устройство USB\VID_3554&PID_FA09\5&2F2DDE8A&0&3 извлечено успешно
+2026-05-13 09:37:20.565 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_00\7&24AE46B&0&0000 не удалось извлечь, код: 13
+2026-05-13 09:37:20.569 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL05\7&2AB59234&0&0004 не удалось извлечь, код: 13
+2026-05-13 09:37:20.572 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL01\7&2AB59234&0&0000 не удалось извлечь, код: 13
+2026-05-13 09:37:20.577 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL06\7&2AB59234&0&0005 не удалось извлечь, код: 13
+2026-05-13 09:37:20.578 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL02\7&2AB59234&0&0001 не удалось извлечь, код: 13
+2026-05-13 09:37:20.583 +03:00 [WRN] Устройство HID\VID_3554&PID_FA09&MI_01&COL03\7&2AB59234&0&0002 не удалось извлечь, код: 13
+2026-05-13 09:37:21.051 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:37:21.054 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:37:21.058 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:37:21.064 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:37:21.091 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-13 09:37:21.168 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-13 09:37:21.643 +03:00 [INF] Показано уведомление: USB заблокировано USB-устройство ввода
+2026-05-13 09:37:21.645 +03:00 [WRN] USB-устройство ЗАБЛОКИРОВАНО политикой: USB-устройство ввода
+2026-05-13 09:37:21.647 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-13 09:37:21.648 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-13 09:37:21.668 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:37:22.681 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-13 09:37:22.682 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-13 09:37:22.683 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-13 09:37:22.694 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:37:23.777 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-13 09:37:23.854 +03:00 [INF] Ограничения USB применены. Заблокировано устройств: 1
+2026-05-13 09:37:23.856 +03:00 [INF] Отключение USB устройства VID_3554&PID_FA09...
+2026-05-13 09:37:24.003 +03:00 [INF] Устройство USB\VID_3554&PID_FA09\5&2F2DDE8A&0&3 извлечено успешно
+2026-05-13 09:38:09.329 +03:00 [INF] Ограничения USB применены. Заблокировано устройств: 1
+2026-05-13 09:38:16.224 +03:00 [INF] Получена команда разблокировки устройства от сервера: USB-устройство ввода (VID:3554 PID:FA09)
+2026-05-13 09:38:16.230 +03:00 [INF] Устройство удалено из реестра блокировки: USB\VID_3554&PID_FA09
+2026-05-13 09:38:16.234 +03:00 [INF] Ограничения USB сняты (реестр пуст)
+2026-05-13 09:38:16.240 +03:00 [INF] Включение USB устройства VID_3554&PID_FA09...
+2026-05-13 09:38:16.335 +03:00 [INF] Устройство USB\VID_3554&PID_FA09\5&2F2DDE8A&0&3 включено успешно
+2026-05-13 09:38:20.617 +03:00 [INF] pnputil enable/scan завершён. Output: ��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col05\7&3a1ad0e8&0&0004
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_00\7&2ad85d48&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_01\6&4a00dcd&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col04\7&2ab59234&0&0003
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_00\6&4a00dcd&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09\5&2f2dde8a&0&3
+���������� ��� ��������.
+
+��� ������� �� �������������� � ���� �������� ��.
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col01\7&3a1ad0e8&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_00\6&2d8ecb84&1&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col06\7&3a1ad0e8&0&0005
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_00\7&24ae46b&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col05\7&2ab59234&0&0004
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col02\7&3a1ad0e8&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_01\6&2d8ecb84&1&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col01\7&2ab59234&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col06\7&2ab59234&0&0005
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col03\7&3a1ad0e8&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col02\7&2ab59234&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col04\7&3a1ad0e8&0&0003
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col03\7&2ab59234&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09\5&c2c3c2d&0&3
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+����� ��������� ������������ ����������.
+������������ ���������., Error: 
+2026-05-13 09:38:40.614 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.618 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.624 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.625 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.627 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.628 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-13 09:38:40.633 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-13 09:38:40.634 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-13 09:38:40.641 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-13 09:38:40.643 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-13 09:38:40.646 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-13 09:38:40.648 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-13 09:38:44.918 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-13 09:38:44.919 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-13 09:38:44.932 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-13 09:38:52.886 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:38:52.888 +03:00 [INF] Включение USB устройства VID_3554&PID_FA09...
+2026-05-13 09:38:56.602 +03:00 [INF] pnputil enable/scan завершён. Output: ��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col05\7&3a1ad0e8&0&0004
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_00\7&2ad85d48&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_01\6&4a00dcd&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col04\7&2ab59234&0&0003
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_00\6&4a00dcd&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09\5&2f2dde8a&0&3
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col01\7&3a1ad0e8&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_00\6&2d8ecb84&1&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col06\7&3a1ad0e8&0&0005
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_00\7&24ae46b&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col05\7&2ab59234&0&0004
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col02\7&3a1ad0e8&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09&MI_01\6&2d8ecb84&1&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col01\7&2ab59234&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col06\7&2ab59234&0&0005
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col03\7&3a1ad0e8&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col02\7&2ab59234&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col04\7&3a1ad0e8&0&0003
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  HID\VID_3554&PID_FA09&MI_01&Col03\7&2ab59234&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_3554&PID_FA09\5&c2c3c2d&0&3
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+����� ��������� ������������ ����������.
+������������ ���������., Error: 
+2026-05-13 09:39:31.648 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:3554 PID:FA09)
+2026-05-13 09:39:38.027 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:40:25.917 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:40:25.923 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:3554 PID:FA09)
+2026-05-13 09:40:25.925 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:40:25.926 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:3554 PID:FA09)
+2026-05-13 09:40:25.930 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-13 09:40:25.932 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:249A PID:5C2F)
+2026-05-13 09:40:25.934 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:40:25.936 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:249A PID:5C2F)
+2026-05-13 09:40:25.939 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:40:25.940 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:249A PID:5C2F)
+2026-05-13 09:40:25.942 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-13 09:40:25.943 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-13 09:40:25.945 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-13 09:40:25.963 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:25.966 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:26.014 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:26.024 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:26.030 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:26.033 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:40:26.035 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-05-13 09:41:06.257 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:41:45.634 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:42:27.415 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:43:09.614 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:43:54.691 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:44:35.597 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:45:14.330 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:45:53.318 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:46:32.011 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:47:10.325 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:47:48.654 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:48:26.399 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:49:11.172 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:49:50.161 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:50:29.890 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:51:08.226 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:51:46.246 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:52:24.295 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:53:03.835 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:53:41.784 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:54:19.826 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:55:01.766 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:55:40.237 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:56:18.652 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:56:56.593 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:57:34.671 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:58:12.905 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:58:51.276 +03:00 [INF] Ограничения USB сняты
+2026-05-13 09:59:29.907 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:00:08.794 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:00:47.199 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:01:25.805 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:02:05.854 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:02:47.530 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:03:26.833 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:04:05.816 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:04:46.967 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:05:29.318 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:06:16.131 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:09:26.905 +03:00 [WRN] SignalR переподключается...
+2026-05-13 10:09:26.944 +03:00 [WRN] SignalR переподключается...
+2026-05-13 10:09:26.946 +03:00 [INF] SignalR переподключён. ConnectionId: hFHlX1lCBwRtjXGMJv_3kA
+2026-05-13 10:09:26.950 +03:00 [INF] SignalR переподключён. ConnectionId: hFHlX1lCBwRtjXGMJv_3kA
+2026-05-13 10:09:40.924 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:10:22.769 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:11:02.669 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:11:45.517 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:12:23.920 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:13:03.182 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:13:41.716 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:14:24.241 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:15:06.124 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:15:46.190 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:16:26.840 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:17:05.701 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:17:46.383 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:18:33.360 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:19:13.541 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:19:52.235 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:20:32.833 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:21:13.191 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:21:53.944 +03:00 [INF] Ограничения USB сняты
+2026-05-13 10:21:58.371 +03:00 [WRN] SignalR переподключается...
+2026-05-13 10:21:58.378 +03:00 [WRN] SignalR переподключается...
+2026-05-13 10:22:07.333 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 542
+2026-05-13 10:22:41.424 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-13 10:22:45.477 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-13 10:22:56.589 +03:00 [WRN] SignalR соединение закрыто
+2026-05-13 10:22:56.936 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 542
+2026-05-13 10:23:31.004 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-13 10:23:35.071 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-13 10:23:46.525 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 542
+2026-05-13 10:24:20.581 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-13 10:24:24.652 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-13 10:24:36.142 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 542

@@ -1,0 +1,252 @@
+2026-06-16 22:31:56.009 +03:00 [INF] Агент OVD Мониторинг инициализирован. MachineId: 3f07fbc183b52a625f7bbb6d1595948e
+2026-06-16 22:31:56.034 +03:00 [INF] Ожидание запуска агента пользователем...
+2026-06-16 22:31:56.095 +03:00 [INF] Значок в трее запущен
+2026-06-16 22:31:56.122 +03:00 [INF] Значок в трее создан
+2026-06-16 22:31:57.652 +03:00 [INF] Конфигурация обновлена. BaseUrl=http://localhost:5050, RegionId=null, OvdId=null
+2026-06-16 22:31:57.653 +03:00 [INF] Агент запущен. BaseUrl=http://localhost:5050
+2026-06-16 22:31:57.658 +03:00 [INF] Агент запущен пользователем через GUI
+2026-06-16 22:31:58.132 +03:00 [INF] Мониторинг USB запущен
+2026-06-16 22:31:58.272 +03:00 [INF] SignalR подключён
+2026-06-16 22:31:58.511 +03:00 [INF] Рабочая станция зарегистрирована
+2026-06-16 22:31:58.658 +03:00 [INF] Найдено подключённых USB-устройств: 4 (после дедупликации: 4)
+2026-06-16 22:31:58.736 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-06-16 22:31:58.736 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-06-16 22:31:58.737 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-06-16 22:31:58.777 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-06-16 22:31:59.070 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-06-16 22:31:59.070 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-06-16 22:31:59.070 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-06-16 22:31:59.082 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-06-16 22:31:59.388 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-06-16 22:31:59.388 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Запоминающее устройство для USB
+2026-06-16 22:31:59.388 +03:00 [INF] Отчёт о подключении USB: Запоминающее устройство для USB
+2026-06-16 22:31:59.406 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-06-16 22:31:59.818 +03:00 [INF] Показано уведомление: обнаружено USB Запоминающее устройство для USB
+2026-06-16 22:31:59.818 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-06-16 22:31:59.818 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-06-16 22:31:59.831 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-06-16 22:32:00.175 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-06-16 22:32:00.310 +03:00 [INF] Ограничения USB сняты
+2026-06-16 22:32:07.873 +03:00 [WRN] Получена команда блокировки устройства от сервера: Составное USB устройство (VID:249A PID:5C2F)
+2026-06-16 22:32:07.876 +03:00 [INF] Устройство добавлено в реестр блокировки: USB\VID_249A&PID_5C2F
+2026-06-16 22:32:07.877 +03:00 [INF] Отключение USB устройства VID_249A&PID_5C2F...
+2026-06-16 22:32:08.229 +03:00 [INF] Устройство HID\VID_249A&PID_5C2F&MI_01&COL02\7&109AAC&0&0001 отключено успешно
+2026-06-16 22:32:08.232 +03:00 [INF] Устройство HID\VID_249A&PID_5C2F&MI_02\7&23C6A316&0&0000 отключено успешно
+2026-06-16 22:32:08.233 +03:00 [WRN] Устройство HID\VID_249A&PID_5C2F&MI_01&COL01\7&109AAC&0&0000 не удалось отключить, код: 0x28 (40)
+2026-06-16 22:32:08.235 +03:00 [WRN] Устройство HID\VID_249A&PID_5C2F&MI_01&COL01\7&109AAC&0&0000 заблокировано вето при извлечении
+2026-06-16 22:32:08.237 +03:00 [INF] Устройство HID\VID_249A&PID_5C2F&MI_00\7&23E7D86E&0&0000 отключено успешно
+2026-06-16 22:32:08.237 +03:00 [WRN] Устройство USB\VID_249A&PID_5C2F&MI_01\6&1DBC5F80&0&0001 не удалось отключить, код: 0x28 (40)
+2026-06-16 22:32:08.238 +03:00 [WRN] Устройство USB\VID_249A&PID_5C2F&MI_01\6&1DBC5F80&0&0001 заблокировано вето при извлечении
+2026-06-16 22:32:08.239 +03:00 [WRN] Устройство USB\VID_249A&PID_5C2F\5&2F2DDE8A&0&3 не удалось отключить, код: 0x28 (40)
+2026-06-16 22:32:08.757 +03:00 [INF] Устройство USB\VID_249A&PID_5C2F\5&2F2DDE8A&0&3 извлечено успешно
+2026-06-16 22:32:08.758 +03:00 [WRN] Устройство USB\VID_249A&PID_5C2F&MI_02\6&1DBC5F80&0&0002 не удалось отключить, код: 0xD (13)
+2026-06-16 22:32:08.759 +03:00 [WRN] Устройство USB\VID_249A&PID_5C2F&MI_00\6&1DBC5F80&0&0000 не удалось отключить, код: 0xD (13)
+2026-06-16 22:32:09.075 +03:00 [INF] Показано уведомление: USB заблокировано Составное USB устройство
+2026-06-16 22:32:11.340 +03:00 [INF] Получена команда разблокировки устройства от сервера: Составное USB устройство (VID:249A PID:5C2F)
+2026-06-16 22:32:11.341 +03:00 [INF] Устройство удалено из реестра блокировки: USB\VID_249A&PID_5C2F
+2026-06-16 22:32:11.341 +03:00 [INF] Ограничения USB сняты (реестр пуст)
+2026-06-16 22:32:11.342 +03:00 [INF] Включение USB устройства VID_249A&PID_5C2F...
+2026-06-16 22:32:11.585 +03:00 [INF] Устройство USB\VID_249A&PID_5C2F\5&2F2DDE8A&0&3 включено успешно
+2026-06-16 22:32:11.585 +03:00 [INF] Устройство USB\VID_249A&PID_5C2F\5&2F2DDE8A&0&3 перечислено заново
+2026-06-16 22:32:12.429 +03:00 [WRN] SignalR переподключается...
+2026-06-16 22:32:12.433 +03:00 [WRN] SignalR переподключается...
+2026-06-16 22:32:21.226 +03:00 [INF] SignalR переподключён. ConnectionId: jQyl7GWF8qNNaxsgEn5DGg
+2026-06-16 22:32:21.228 +03:00 [INF] SignalR переподключён. ConnectionId: jQyl7GWF8qNNaxsgEn5DGg
+2026-06-16 22:32:42.995 +03:00 [INF] pnputil enable/scan завершён. Output: ��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&1b6474d0&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&2def431b&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&1dbc5f80&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\6&21ddc65&0&3
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&2f2dde8a&0&1
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&2f2dde8a&0&3
+���������� ��� ��������.
+
+��� ������� �� �������������� � ���� �������� ��.
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\7&c3b3586&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\7&c3b3586&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&1b6474d0&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\7&c3b3586&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&2def431b&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&1dbc5f80&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&8aac42b&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&8aac42b&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&318bdd8d&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&8aac42b&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&16d56630&0&1
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&16d56630&0&2
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&16d56630&0&3
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&318bdd8d&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&318bdd8d&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F\5&c2c3c2d&0&1
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&1b6474d0&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_02\6&794f6c3&0&0002
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&2def431b&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_01\6&794f6c3&0&0001
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&1dbc5f80&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+�� ������� �������� ����������:  USB\VID_249A&PID_5C2F&MI_00\6&794f6c3&0&0000
+���������� �� ����������.
+
+��������� ��������� PnP (����������)
+
+����� ��������� ������������ ����������.
+������������ ���������.
+2026-06-16 22:32:51.913 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-06-16 22:32:51.914 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-06-16 22:32:51.964 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-06-16 22:32:52.046 +03:00 [INF] Ограничения USB сняты
+2026-06-16 22:32:54.035 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-06-16 22:32:54.036 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-06-16 22:32:54.054 +03:00 [INF] USB-устройство отправлено. Статус: approved
+2026-06-16 22:32:58.794 +03:00 [WRN] SignalR переподключается...
+2026-06-16 22:32:58.797 +03:00 [WRN] SignalR переподключается...
+2026-06-16 22:33:01.582 +03:00 [INF] Значок в трее освобождён
+2026-06-16 22:33:01.587 +03:00 [INF] Значок в трее освобождён
+2026-06-16 22:33:06.998 +03:00 [ERR] Ошибка снимка процессов
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI — копия (2)\agent\Worker.cs:line 572
+2026-06-16 22:33:07.042 +03:00 [ERR] Ошибка снимка сети
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI — копия (2)\agent\Worker.cs:line 610
+2026-06-16 22:33:07.046 +03:00 [INF] Мониторинг USB остановлен
+2026-06-16 22:33:07.052 +03:00 [WRN] SignalR соединение закрыто
+2026-06-16 22:33:11.159 +03:00 [WRN] Не удалось отправить офлайн-статус
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI — копия (2)\agent\Worker.cs:line 234
+2026-06-16 22:33:11.160 +03:00 [INF] Значок в трее освобождён
+2026-06-16 22:33:11.160 +03:00 [INF] Мониторинг USB остановлен

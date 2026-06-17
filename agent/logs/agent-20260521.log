@@ -1,0 +1,1400 @@
+2026-05-21 17:14:36.233 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 17:14:36.264 +03:00 [INF] Значок в трее запущен
+2026-05-21 17:14:36.341 +03:00 [INF] Значок в трее создан
+2026-05-21 17:14:36.628 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 17:14:36.870 +03:00 [INF] SignalR подключён
+2026-05-21 17:14:37.012 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:14:37.147 +03:00 [INF] Найдено подключённых USB-устройств: 8 (после дедупликации: 3)
+2026-05-21 17:14:37.171 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 17:14:37.172 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:14:37.174 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:14:37.242 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:14:37.652 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:14:37.653 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:14:37.654 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:14:37.707 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:14:37.962 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:14:37.963 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:14:37.963 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:14:37.975 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:14:38.251 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:14:38.303 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:14:54.603 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:14:54.605 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:14:54.607 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:14:54.609 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:14:54.611 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:14:54.612 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:14:54.640 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:14:54.712 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-21 17:14:54.712 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-21 17:15:09.864 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.865 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.866 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.868 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.869 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.871 +03:00 [INF] USB-устройство отключено: USB-устройство ввода
+2026-05-21 17:15:09.872 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:15:09.873 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:15:09.889 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-21 17:15:09.890 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-21 17:15:09.890 +03:00 [INF] Отчёт об отключении USB отправлен: USB-устройство ввода
+2026-05-21 17:15:09.951 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:15:18.977 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:15:20.571 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:249A PID:5C2F)
+2026-05-21 17:15:20.591 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-21 17:15:20.611 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:15:27.360 +03:00 [INF] USB-устройство подключено: USB-устройство ввода (VID:3554 PID:FA09)
+2026-05-21 17:15:27.368 +03:00 [INF] Отчёт о подключении USB: USB-устройство ввода
+2026-05-21 17:15:27.404 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:15:58.715 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:16:38.015 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:17:16.643 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:17:57.948 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:18:39.928 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:19:20.687 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:20:00.012 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:20:40.108 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:21:18.953 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:22:03.497 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:22:43.371 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:23:23.311 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:24:05.417 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:24:48.148 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:25:30.671 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:26:12.120 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:26:53.923 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:27:15.991 +03:00 [INF] USB-устройство подключено: Apple iPhone (VID:05AC PID:12A8)
+2026-05-21 17:27:15.994 +03:00 [INF] Отчёт о подключении USB: Apple iPhone
+2026-05-21 17:27:16.016 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:27:16.621 +03:00 [INF] Показано уведомление: обнаружено USB Apple iPhone
+2026-05-21 17:27:35.587 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:28:19.159 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:29:02.002 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:29:45.592 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:30:27.832 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:31:10.179 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:31:52.252 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:32:19.720 +03:00 [INF] Статус агента переведён в офлайн перед завершением
+2026-05-21 17:32:19.724 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:32:19.952 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:32:19.953 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:32:19.970 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 17:32:19.973 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:32:19.973 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:32:25.239 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 17:32:25.271 +03:00 [INF] Значок в трее запущен
+2026-05-21 17:32:25.931 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 17:32:26.094 +03:00 [INF] SignalR подключён
+2026-05-21 17:32:26.129 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:32:26.338 +03:00 [INF] Значок в трее создан
+2026-05-21 17:32:26.445 +03:00 [INF] Найдено подключённых USB-устройств: 4 (после дедупликации: 4)
+2026-05-21 17:32:26.457 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 17:32:26.458 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:32:26.461 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:32:26.485 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:32:26.788 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:32:26.789 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:32:26.790 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:32:26.800 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:32:27.108 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:32:27.110 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:32:27.111 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:32:27.122 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:32:27.415 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:32:27.417 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Apple Mobile Device USB Composite Device
+2026-05-21 17:32:27.418 +03:00 [INF] Отчёт о подключении USB: Apple Mobile Device USB Composite Device
+2026-05-21 17:32:27.432 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:32:27.713 +03:00 [INF] Показано уведомление: обнаружено USB Apple Mobile Device USB Composite Device
+2026-05-21 17:32:27.752 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:33:09.655 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:33:51.557 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:34:33.602 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:35:15.271 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:35:56.967 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:36:38.855 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:37:20.440 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:38:01.999 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:38:43.724 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:39:25.237 +03:00 [WRN] Ошибка heartbeat: "NotFound" - {"message":"Рабочая станция не найдена"}
+2026-05-21 17:39:25.245 +03:00 [WRN] Ошибка синхронизации политик: "NotFound"
+2026-05-21 17:39:36.577 +03:00 [WRN] Ошибка снимка процессов: "NotFound" - {"message":"Workstation not found"}
+2026-05-21 17:39:36.660 +03:00 [WRN] Ошибка снимка сети: "NotFound" - {"message":"Workstation not found"}
+2026-05-21 17:40:06.683 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:40:06.698 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:40:48.657 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:41:30.521 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:42:12.490 +03:00 [WRN] Ошибка heartbeat: "NotFound" - {"message":"Рабочая станция не найдена"}
+2026-05-21 17:42:12.499 +03:00 [WRN] Ошибка синхронизации политик: "NotFound"
+2026-05-21 17:42:24.784 +03:00 [WRN] Ошибка снимка процессов: "NotFound" - {"message":"Workstation not found"}
+2026-05-21 17:42:24.859 +03:00 [WRN] Ошибка снимка сети: "NotFound" - {"message":"Workstation not found"}
+2026-05-21 17:42:54.877 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:42:54.899 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:43:37.228 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:44:19.487 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:44:30.196 +03:00 [ERR] Ошибка снимка процессов
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 17:44:30.244 +03:00 [ERR] Ошибка снимка сети
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 17:44:30.255 +03:00 [INF] Статус агента переведён в офлайн перед завершением
+2026-05-21 17:44:30.257 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:44:30.260 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:44:30.261 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:44:30.272 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 17:44:30.275 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:44:30.275 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:44:36.996 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 17:44:37.027 +03:00 [INF] Значок в трее запущен
+2026-05-21 17:44:37.104 +03:00 [INF] Значок в трее создан
+2026-05-21 17:44:37.639 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 17:44:37.772 +03:00 [INF] SignalR подключён
+2026-05-21 17:44:37.805 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:44:38.080 +03:00 [INF] Найдено подключённых USB-устройств: 4 (после дедупликации: 4)
+2026-05-21 17:44:38.093 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 17:44:38.093 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:44:38.095 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:44:38.117 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:44:38.390 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:44:38.391 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:44:38.392 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:44:38.403 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:44:38.657 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:44:38.658 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:44:38.658 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:44:38.669 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:44:38.946 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:44:38.947 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Apple Mobile Device USB Composite Device
+2026-05-21 17:44:38.948 +03:00 [INF] Отчёт о подключении USB: Apple Mobile Device USB Composite Device
+2026-05-21 17:44:38.959 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:44:39.210 +03:00 [INF] Показано уведомление: обнаружено USB Apple Mobile Device USB Composite Device
+2026-05-21 17:44:39.234 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:44:53.713 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:44:53.716 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:44:53.731 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:44:55.986 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:44:55.987 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:44:55.999 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:45:04.743 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 17:45:04.746 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:45:04.765 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:45:09.284 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:3554 PID:FA09)
+2026-05-21 17:45:09.286 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:45:09.301 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:45:14.053 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:45:14.055 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:45:14.069 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:45:16.138 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 17:45:16.141 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:45:16.157 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:45:18.559 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:45:18.560 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 17:45:18.574 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 17:45:20.475 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:46:01.832 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:46:43.296 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:47:24.862 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:48:06.786 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:48:49.342 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:49:27.573 +03:00 [WRN] SignalR переподключается...
+2026-05-21 17:49:27.577 +03:00 [WRN] SignalR переподключается...
+2026-05-21 17:49:35.164 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-21 17:49:39.214 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-21 17:49:55.260 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 17:49:59.408 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 17:50:25.832 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 17:50:33.497 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-21 17:50:37.545 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-21 17:50:53.581 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 17:50:57.705 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 17:51:31.760 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-21 17:51:35.816 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-21 17:51:51.584 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 17:51:55.704 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 17:52:29.758 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 459
+2026-05-21 17:52:33.863 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 306
+2026-05-21 17:52:49.400 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 17:52:53.551 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 17:53:21.842 +03:00 [INF] Статус агента переведён в офлайн перед завершением
+2026-05-21 17:53:21.845 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:53:21.847 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:53:21.848 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:53:21.853 +03:00 [INF] Значок в трее освобождён
+2026-05-21 17:53:21.854 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 17:53:25.623 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 17:53:25.654 +03:00 [INF] Значок в трее запущен
+2026-05-21 17:53:25.727 +03:00 [INF] Значок в трее создан
+2026-05-21 17:53:26.119 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 17:53:26.274 +03:00 [INF] SignalR подключён
+2026-05-21 17:53:26.324 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 17:53:26.530 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 17:53:26.578 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 17:53:26.579 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:53:26.580 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:53:26.633 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:53:26.951 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:53:26.953 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 17:53:26.954 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 17:53:26.973 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:53:27.300 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 17:53:27.301 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Apple Mobile Device USB Composite Device
+2026-05-21 17:53:27.302 +03:00 [INF] Отчёт о подключении USB: Apple Mobile Device USB Composite Device
+2026-05-21 17:53:27.316 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 17:53:27.602 +03:00 [INF] Показано уведомление: обнаружено USB Apple Mobile Device USB Composite Device
+2026-05-21 17:53:27.672 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:54:09.948 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:54:51.457 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:55:32.816 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:56:14.167 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:56:56.387 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:57:38.217 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:58:21.012 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:59:03.424 +03:00 [INF] Ограничения USB сняты
+2026-05-21 17:59:45.679 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:00:27.894 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:01:10.433 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:01:52.655 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:02:01.306 +03:00 [WRN] SignalR переподключается...
+2026-05-21 18:02:01.310 +03:00 [WRN] SignalR переподключается...
+2026-05-21 18:02:08.931 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 18:02:13.095 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 539
+2026-05-21 18:02:37.916 +03:00 [WRN] Не удалось отправить офлайн-статус при завершении
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\agent\Worker.cs:line 159
+2026-05-21 18:02:37.924 +03:00 [INF] Значок в трее освобождён
+2026-05-21 18:02:37.928 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 18:02:37.933 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 18:02:37.938 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 18:02:37.942 +03:00 [INF] Значок в трее освобождён
+2026-05-21 18:02:37.944 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 18:03:33.699 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 18:03:33.731 +03:00 [INF] Значок в трее запущен
+2026-05-21 18:03:33.805 +03:00 [INF] Значок в трее создан
+2026-05-21 18:03:34.207 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 18:03:34.426 +03:00 [INF] SignalR подключён
+2026-05-21 18:03:34.644 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 18:03:34.853 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 18:03:34.919 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 18:03:34.920 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 18:03:34.922 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 18:03:34.965 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 18:03:35.231 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 18:03:35.232 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 18:03:35.233 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 18:03:35.249 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 18:03:35.511 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 18:03:35.511 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Apple Mobile Device USB Composite Device
+2026-05-21 18:03:35.512 +03:00 [INF] Отчёт о подключении USB: Apple Mobile Device USB Composite Device
+2026-05-21 18:03:35.522 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 18:03:35.787 +03:00 [INF] Показано уведомление: обнаружено USB Apple Mobile Device USB Composite Device
+2026-05-21 18:03:35.843 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:04:14.401 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 18:04:18.037 +03:00 [INF] Настройки сохранены: RegionId="10000000-0000-0000-0000-000000000001", OvdId="20000000-0000-0000-0000-000000000001"
+2026-05-21 18:04:18.040 +03:00 [INF] Настройки изменены через трей. RegionId="10000000-0000-0000-0000-000000000001", OvdId="20000000-0000-0000-0000-000000000001". Требуется перерегистрация.
+2026-05-21 18:04:18.041 +03:00 [INF] Настройки региона/ОВД обновлены через трей
+2026-05-21 18:04:18.260 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 18:04:18.284 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:05:00.495 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:05:42.083 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:06:24.047 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:07:06.484 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:07:48.343 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:08:30.529 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:09:12.280 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:09:54.037 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:10:35.507 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:11:21.352 +03:00 [WRN] Ошибка heartbeat: "InternalServerError" - System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|209_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Api.Controllers.WorkstationsController.Heartbeat(HeartbeatRequest request, CancellationToken ct) in C:\DP_KIMI\backend\src\Api\Controllers\WorkstationsController.cs:line 264
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Api.Middleware.SecurityHeadersMiddleware.InvokeAsync(HttpContext context) in C:\DP_KIMI\backend\src\Api\Middleware\SecurityHeadersMiddleware.cs:line 20
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+HEADERS
+=======
+Host: localhost:5050
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+
+2026-05-21 18:11:25.429 +03:00 [WRN] Ошибка синхронизации политик: "InternalServerError"
+2026-05-21 18:11:26.621 +03:00 [WRN] SignalR переподключается...
+2026-05-21 18:11:26.626 +03:00 [WRN] SignalR переподключается...
+2026-05-21 18:11:46.810 +03:00 [INF] SignalR переподключён. ConnectionId: 9mW8z_dY0_r50Zc3LmaQTg
+2026-05-21 18:11:46.815 +03:00 [INF] SignalR переподключён. ConnectionId: 9mW8z_dY0_r50Zc3LmaQTg
+2026-05-21 18:12:10.291 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:12:52.005 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:13:33.774 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:14:15.842 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:14:49.978 +03:00 [ERR] Ошибка снимка процессов
+System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 10 seconds elapsing.
+ ---> System.TimeoutException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: Операция ввода/вывода была прервана из-за завершения потока команд или по запросу приложения..
+ ---> System.Net.Sockets.SocketException (995): Операция ввода/вывода была прервана из-за завершения потока команд или по запросу приложения.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 501
+2026-05-21 18:15:20.365 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:16:02.524 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:16:44.142 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:17:26.381 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:18:20.925 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:19:03.569 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:19:45.416 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:20:27.290 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:21:09.163 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:21:51.354 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:22:34.166 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:22:42.608 +03:00 [INF] USB-устройство отключено: Apple Mobile Device USB Composite Device
+2026-05-21 18:22:42.610 +03:00 [INF] USB-устройство отключено: Apple Mobile Device USB Composite Device
+2026-05-21 18:22:42.657 +03:00 [INF] Отчёт об отключении USB отправлен: Apple Mobile Device USB Composite Device
+2026-05-21 18:23:16.625 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:23:58.908 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:24:41.179 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:24:49.808 +03:00 [INF] USB-устройство подключено: Apple Mobile Device USB Composite Device (VID:05AC PID:12A8)
+2026-05-21 18:24:49.811 +03:00 [INF] Отчёт о подключении USB: Apple Mobile Device USB Composite Device
+2026-05-21 18:24:49.843 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 18:25:23.829 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:26:06.162 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:26:48.612 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:27:30.922 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:28:13.449 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:28:55.957 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:29:38.609 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:30:21.243 +03:00 [INF] Ограничения USB сняты
+2026-05-21 18:31:03.050 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:02:07.096 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 20:02:07.129 +03:00 [INF] Значок в трее запущен
+2026-05-21 20:02:07.210 +03:00 [INF] Значок в трее создан
+2026-05-21 20:02:07.612 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 20:02:07.888 +03:00 [INF] SignalR подключён
+2026-05-21 20:02:07.996 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 20:02:08.242 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 20:02:08.300 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 20:02:08.301 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:02:08.303 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:02:08.417 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:02:08.828 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:02:08.830 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:02:08.830 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:02:08.843 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:02:09.132 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:02:09.133 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:02:09.133 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:02:09.144 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:02:09.431 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:02:09.488 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:02:49.258 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:03:30.480 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:03:32.935 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 20:04:09.479 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:04:49.707 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:05:27.516 +03:00 [INF] Настройки сохранены: RegionId="10000000-0000-0000-0000-000000000001", OvdId="20000000-0000-0000-0000-000000000001"
+2026-05-21 20:05:27.519 +03:00 [INF] Настройки изменены через трей. RegionId="10000000-0000-0000-0000-000000000001", OvdId="20000000-0000-0000-0000-000000000001". Требуется перерегистрация.
+2026-05-21 20:05:27.520 +03:00 [INF] Настройки обновлены через трей
+2026-05-21 20:05:29.182 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 20:05:29.192 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:05:38.863 +03:00 [ERR] Ошибка снимка процессов
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 509
+2026-05-21 20:05:38.911 +03:00 [ERR] Ошибка снимка сети
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 547
+2026-05-21 20:05:38.930 +03:00 [INF] Статус агента переведён в офлайн перед завершением
+2026-05-21 20:05:38.933 +03:00 [INF] Значок в трее освобождён
+2026-05-21 20:05:38.938 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 20:05:38.939 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 20:05:38.953 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 20:05:38.955 +03:00 [INF] Значок в трее освобождён
+2026-05-21 20:05:38.955 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 20:05:43.303 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 20:05:43.332 +03:00 [INF] Значок в трее запущен
+2026-05-21 20:05:43.402 +03:00 [INF] Значок в трее создан
+2026-05-21 20:05:43.606 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 20:05:43.736 +03:00 [INF] SignalR подключён
+2026-05-21 20:05:43.768 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 20:05:43.923 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 20:05:43.937 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 20:05:43.938 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:05:43.939 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:05:43.957 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:05:44.223 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:05:44.224 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:05:44.225 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:05:44.234 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:05:44.488 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:05:44.488 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 20:05:44.489 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:05:44.499 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:05:44.743 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 20:05:44.772 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:06:25.353 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:07:05.449 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:07:45.088 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:08:23.912 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:09:02.570 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:09:41.924 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:10:21.308 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:11:00.376 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:11:39.130 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:12:17.057 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:12:54.766 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:13:33.233 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:14:11.286 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:14:49.014 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:15:27.832 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:16:07.077 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:16:47.740 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:17:27.569 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:18:07.542 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:18:47.256 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:19:27.810 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:20:08.024 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:20:47.406 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:21:27.560 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:22:07.447 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:22:46.386 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:23:27.418 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:24:08.066 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:24:49.370 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:25:30.709 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:26:12.078 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:26:53.771 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:27:35.058 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:28:08.531 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 20:28:08.533 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 20:28:08.564 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 20:28:15.200 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:3554 PID:FA09)
+2026-05-21 20:28:15.201 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 20:28:15.207 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 20:28:16.384 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:28:57.665 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:29:39.030 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:30:20.532 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:31:02.130 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:31:44.001 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:32:25.247 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:33:06.746 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:33:48.340 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:34:29.546 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:35:10.701 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:35:51.517 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:36:32.414 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:37:13.680 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:37:55.942 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:38:38.118 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:39:20.209 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:40:01.134 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:40:41.935 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:41:22.859 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:42:03.783 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:42:44.557 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:43:25.313 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:44:06.406 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:44:48.466 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:45:30.108 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:46:11.505 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:46:52.203 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:47:32.937 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:48:13.628 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:48:53.494 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:49:33.721 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:50:15.045 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:50:55.572 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:51:35.669 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:52:15.794 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:52:55.728 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:53:36.303 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:54:16.904 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:54:56.609 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:55:36.660 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:56:17.811 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:56:59.183 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:57:39.639 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:58:19.585 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:59:00.120 +03:00 [INF] Ограничения USB сняты
+2026-05-21 20:59:42.153 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:00:23.952 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:01:05.571 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:01:51.028 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:02:33.426 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:03:15.633 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:03:58.720 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:04:40.964 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:05:23.106 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:06:05.092 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:06:47.372 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:07:29.277 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:08:10.699 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:08:52.444 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:09:33.972 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:10:15.123 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:10:57.046 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:11:38.021 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:12:19.272 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:22:02.757 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 21:22:02.787 +03:00 [INF] Значок в трее запущен
+2026-05-21 21:22:02.863 +03:00 [INF] Значок в трее создан
+2026-05-21 21:22:03.433 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 21:22:03.714 +03:00 [INF] SignalR подключён
+2026-05-21 21:22:03.903 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 21:22:04.024 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 21:22:04.077 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 21:22:04.078 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:04.080 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:04.121 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:04.495 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:04.496 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:04.497 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:04.506 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:04.773 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:04.774 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:04.775 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:04.796 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:05.057 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:05.119 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:22:23.730 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 21:22:33.103 +03:00 [INF] Настройки сохранены: RegionId=null, OvdId=null
+2026-05-21 21:22:33.105 +03:00 [INF] Настройки изменены через трей. RegionId=null, OvdId=null. Требуется перерегистрация.
+2026-05-21 21:22:33.106 +03:00 [INF] Настройки обновлены через трей
+2026-05-21 21:22:36.955 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:22:36.959 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:22:36.960 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:22:36.977 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 21:22:36.979 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:22:36.981 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:22:45.165 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 21:22:45.195 +03:00 [INF] Значок в трее запущен
+2026-05-21 21:22:45.271 +03:00 [INF] Значок в трее создан
+2026-05-21 21:22:45.624 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 21:22:45.762 +03:00 [INF] SignalR подключён
+2026-05-21 21:22:45.793 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 21:22:46.000 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 21:22:46.015 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 21:22:46.016 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:46.018 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:46.034 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:46.307 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:46.308 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:46.308 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:46.316 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:46.565 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:46.566 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:22:46.567 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:22:46.579 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:22:46.840 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:22:46.865 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:22:47.181 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 21:23:25.788 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:24:04.118 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 21:24:06.303 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:24:16.455 +03:00 [INF] Настройки сохранены: RegionId="10000000-0000-0000-0000-000000000002", OvdId=null
+2026-05-21 21:24:16.458 +03:00 [INF] Настройки изменены через трей. RegionId="10000000-0000-0000-0000-000000000002", OvdId=null. Требуется перерегистрация.
+2026-05-21 21:24:16.459 +03:00 [INF] Настройки обновлены через трей
+2026-05-21 21:24:33.027 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:24:33.030 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:24:33.031 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:24:33.046 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 21:24:33.048 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:24:33.049 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:29:24.762 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 21:29:24.794 +03:00 [INF] Значок в трее запущен
+2026-05-21 21:29:25.117 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 21:29:25.309 +03:00 [INF] SignalR подключён
+2026-05-21 21:29:25.642 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 21:29:25.817 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 21:29:25.931 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 21:29:25.932 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:29:25.934 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:29:25.938 +03:00 [INF] Значок в трее создан
+2026-05-21 21:29:25.977 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:29:26.357 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:29:26.358 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:29:26.359 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:29:26.371 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:29:26.640 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:29:26.642 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:29:26.642 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:29:26.663 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:29:26.920 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:29:26.973 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:29:40.357 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 21:29:44.450 +03:00 [INF] Настройки сохранены: RegionId="10000000-0000-0000-0000-000000000002", OvdId="20000000-0000-0000-0000-000000000006", RdpUsername=(set), RdpPasswordSet=(set)
+2026-05-21 21:29:44.452 +03:00 [INF] Настройки изменены через трей. RegionId="10000000-0000-0000-0000-000000000002", OvdId="20000000-0000-0000-0000-000000000006". Требуется перерегистрация.
+2026-05-21 21:29:44.453 +03:00 [INF] Настройки обновлены через трей
+2026-05-21 21:29:48.310 +03:00 [WRN] Получена команда отключения от сервера. Завершение работы...
+2026-05-21 21:29:48.313 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:30:02.306 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 21:30:02.335 +03:00 [INF] Значок в трее запущен
+2026-05-21 21:30:02.416 +03:00 [INF] Значок в трее создан
+2026-05-21 21:30:02.681 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 21:30:02.824 +03:00 [INF] SignalR подключён
+2026-05-21 21:30:02.858 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 21:30:03.021 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 21:30:03.034 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 21:30:03.035 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:30:03.036 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:30:03.101 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:30:03.371 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:30:03.372 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:30:03.373 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:30:03.389 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:30:03.649 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:30:03.649 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 21:30:03.650 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 21:30:03.663 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 21:30:03.917 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 21:30:03.955 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:30:07.970 +03:00 [INF] Загрузка списка регионов и ОВД...
+2026-05-21 21:30:43.674 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:31:22.247 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:32:00.358 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:32:39.696 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:33:18.264 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:33:57.350 +03:00 [INF] Ограничения USB сняты
+2026-05-21 21:34:32.466 +03:00 [WRN] SignalR переподключается...
+2026-05-21 21:34:32.469 +03:00 [WRN] SignalR переподключается...
+2026-05-21 21:34:39.385 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 467
+2026-05-21 21:34:43.450 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 312
+2026-05-21 21:34:50.911 +03:00 [ERR] Ошибка снимка процессов
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 509
+2026-05-21 21:34:50.947 +03:00 [ERR] Ошибка снимка сети
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 547
+2026-05-21 21:34:55.022 +03:00 [WRN] Не удалось отправить офлайн-статус при завершении
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.ExecuteAsync(CancellationToken stoppingToken) in C:\DP_KIMI\agent\Worker.cs:line 165
+2026-05-21 21:34:55.031 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:34:55.036 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:34:55.038 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 21:34:55.051 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 21:34:55.054 +03:00 [INF] Значок в трее освобождён
+2026-05-21 21:34:55.055 +03:00 [INF] Мониторинг USB остановлен
+2026-05-21 22:34:01.043 +03:00 [INF] Агент OVD Мониторинг запущен. MachineId: 531b6db4482d7d783571c504398e73ba
+2026-05-21 22:34:01.073 +03:00 [INF] Значок в трее запущен
+2026-05-21 22:34:01.436 +03:00 [INF] Мониторинг USB запущен
+2026-05-21 22:34:01.616 +03:00 [INF] SignalR подключён
+2026-05-21 22:34:01.934 +03:00 [INF] Значок в трее создан
+2026-05-21 22:34:01.953 +03:00 [INF] Рабочая станция зарегистрирована
+2026-05-21 22:34:02.138 +03:00 [INF] Найдено подключённых USB-устройств: 3 (после дедупликации: 3)
+2026-05-21 22:34:02.231 +03:00 [INF] Список подключённых USB-устройств очищен на сервере перед сканированием
+2026-05-21 22:34:02.232 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 22:34:02.234 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:34:02.287 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:34:02.543 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 22:34:02.544 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 22:34:02.545 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:34:02.558 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:34:02.820 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 22:34:02.821 +03:00 [INF] Обнаружено уже подключённое USB-устройство: Составное USB устройство
+2026-05-21 22:34:02.821 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:34:02.834 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:34:03.092 +03:00 [INF] Показано уведомление: обнаружено USB Составное USB устройство
+2026-05-21 22:34:03.149 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:34:42.139 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:35:20.648 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:35:58.541 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:36:36.918 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:37:15.837 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:37:54.110 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:38:32.677 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:39:11.687 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:39:51.582 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:39:54.249 +03:00 [WRN] SignalR переподключается...
+2026-05-21 22:39:54.252 +03:00 [WRN] SignalR переподключается...
+2026-05-21 22:40:06.001 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 509
+2026-05-21 22:40:10.168 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 547
+2026-05-21 22:40:16.933 +03:00 [INF] SignalR переподключён. ConnectionId: d7hj6RV96rEw5BnLlosrWw
+2026-05-21 22:40:16.937 +03:00 [INF] SignalR переподключён. ConnectionId: d7hj6RV96rEw5BnLlosrWw
+2026-05-21 22:40:40.339 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:41:17.841 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:41:55.119 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:42:32.296 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:43:10.847 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:43:49.098 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:44:27.538 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:45:05.510 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:45:43.824 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:46:21.748 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:47:00.063 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:47:39.046 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:48:17.274 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:48:55.240 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:49:33.932 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:50:12.407 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:50:40.773 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:50:40.774 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:50:40.840 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 22:50:45.136 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 22:50:45.148 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:50:45.171 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:50:49.562 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:50:49.563 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:50:49.573 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 22:50:51.721 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 22:50:51.725 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:50:51.737 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:50:52.068 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:51:05.333 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:51:05.337 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:51:05.351 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 22:51:09.719 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 22:51:09.725 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:51:09.737 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:51:11.939 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:51:11.940 +03:00 [INF] USB-устройство отключено: Составное USB устройство
+2026-05-21 22:51:11.969 +03:00 [INF] Отчёт об отключении USB отправлен: Составное USB устройство
+2026-05-21 22:51:16.252 +03:00 [INF] USB-устройство подключено: Составное USB устройство (VID:249A PID:5C2F)
+2026-05-21 22:51:16.253 +03:00 [INF] Отчёт о подключении USB: Составное USB устройство
+2026-05-21 22:51:16.296 +03:00 [INF] USB-устройство отправлено. Статус: pending
+2026-05-21 22:51:30.151 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:52:09.680 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:52:54.826 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:53:39.071 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:54:18.533 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:54:57.804 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:55:36.033 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:56:14.619 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:56:53.044 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:57:31.405 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:58:10.376 +03:00 [INF] Ограничения USB сняты
+2026-05-21 22:58:31.725 +03:00 [WRN] SignalR переподключается...
+2026-05-21 22:58:31.733 +03:00 [WRN] SignalR переподключается...
+2026-05-21 22:58:55.281 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 467
+2026-05-21 22:58:59.350 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 312
+2026-05-21 22:59:12.641 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 509
+2026-05-21 22:59:16.772 +03:00 [ERR] Ошибка снимка сети
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendNetworkSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 547
+2026-05-21 22:59:29.989 +03:00 [WRN] SignalR соединение закрыто
+2026-05-21 22:59:51.021 +03:00 [ERR] Ошибка запроса heartbeat
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.TryHeartbeatAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 467
+2026-05-21 22:59:55.065 +03:00 [ERR] Ошибка синхронизации политик
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SyncPoliciesAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 312
+2026-05-21 23:00:07.821 +03:00 [ERR] Ошибка снимка процессов
+System.Net.Http.HttpRequestException: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:5050)
+ ---> System.Net.Sockets.SocketException (10061): Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Agent.Worker.SendProcessSnapshotAsync(HttpClient client, CancellationToken ct) in C:\DP_KIMI\agent\Worker.cs:line 509
+2026-05-21 23:00:40.182 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:01:19.964 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:01:58.483 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:02:38.961 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:03:18.116 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:03:57.168 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:04:35.887 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:05:14.367 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:05:53.086 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:06:31.809 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:07:13.746 +03:00 [INF] Ограничения USB сняты
+2026-05-21 23:07:54.557 +03:00 [INF] Ограничения USB сняты

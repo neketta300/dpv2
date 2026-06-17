@@ -1,0 +1,71 @@
+2026-06-16 22:26:33.601 +03:00 [INF] Служба очистки процессов запущена
+2026-06-16 22:26:33.601 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-06-16 22:26:33.640 +03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5050: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+ ---> System.Net.Sockets.SocketException (10048): Обычно разрешается только одно использование адреса сокета (протокол/сетевой адрес/порт).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-16 22:31:48.228 +03:00 [INF] Служба очистки процессов запущена
+2026-06-16 22:31:48.229 +03:00 [INF] Служба статуса рабочих станций запущена
+2026-06-16 22:31:56.418 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 192.0548 ms
+2026-06-16 22:31:56.475 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 18.5392 ms
+2026-06-16 22:31:58.180 +03:00 [INF] HTTP POST /hubs/agents/negotiate responded 200 in 10.4078 ms
+2026-06-16 22:31:58.507 +03:00 [INF] HTTP POST /api/v1/workstations/register responded 200 in 215.5174 ms
+2026-06-16 22:31:58.732 +03:00 [INF] HTTP POST /api/v1/devices/clear-connected responded 200 in 72.2893 ms
+2026-06-16 22:31:58.771 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 31.9152 ms
+2026-06-16 22:31:59.079 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 7.5730 ms
+2026-06-16 22:31:59.400 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 10.6723 ms
+2026-06-16 22:31:59.828 +03:00 [INF] HTTP POST /api/v1/devices/detected responded 200 in 8.6174 ms
+2026-06-16 22:32:00.210 +03:00 [INF] HTTP POST /api/v1/workstations/heartbeat responded 200 in 26.0569 ms
+2026-06-16 22:32:00.270 +03:00 [INF] HTTP GET /api/v1/devices/policies/3f07fbc183b52a625f7bbb6d1595948e responded 200 in 41.6476 ms
+2026-06-16 22:32:01.583 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 204 in 1.8209 ms
+2026-06-16 22:32:01.583 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 204 in 0.7726 ms
+2026-06-16 22:32:02.902 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.1316 ms
+2026-06-16 22:32:02.902 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0590 ms
+2026-06-16 22:32:02.903 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/stats responded 204 in 0.0491 ms
+2026-06-16 22:32:02.903 +03:00 [INF] HTTP OPTIONS /api/v1/dashboard/regions responded 204 in 0.0358 ms
+2026-06-16 22:32:03.131 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 214.0948 ms
+2026-06-16 22:32:03.156 +03:00 [INF] HTTP GET /api/v1/dashboard/stats responded 200 in 245.5212 ms
+2026-06-16 22:32:03.183 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 270.8647 ms
+2026-06-16 22:32:03.183 +03:00 [INF] HTTP GET /api/v1/dashboard/regions responded 200 in 264.5946 ms
+2026-06-16 22:32:03.973 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0882 ms
+2026-06-16 22:32:03.974 +03:00 [INF] HTTP OPTIONS /api/v1/workstations responded 204 in 0.0828 ms
+2026-06-16 22:32:03.975 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.0359 ms
+2026-06-16 22:32:03.977 +03:00 [INF] HTTP OPTIONS /api/v1/regions responded 204 in 0.1101 ms
+2026-06-16 22:32:03.979 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0622 ms
+2026-06-16 22:32:03.980 +03:00 [INF] HTTP OPTIONS /api/v1/ovds responded 204 in 0.0672 ms
+2026-06-16 22:32:04.014 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 4.1635 ms
+2026-06-16 22:32:04.014 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 5.7662 ms
+2026-06-16 22:32:04.015 +03:00 [INF] HTTP GET /api/v1/regions responded 200 in 9.0275 ms
+2026-06-16 22:32:04.023 +03:00 [INF] HTTP GET /api/v1/ovds responded 200 in 11.6636 ms
+2026-06-16 22:32:04.075 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 69.9617 ms
+2026-06-16 22:32:04.075 +03:00 [INF] HTTP GET /api/v1/workstations responded 200 in 70.9721 ms
+2026-06-16 22:32:04.990 +03:00 [INF] HTTP GET /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 200 in 159.2016 ms
+2026-06-16 22:32:04.991 +03:00 [INF] HTTP GET /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 200 in 160.6898 ms
+2026-06-16 22:32:07.738 +03:00 [INF] HTTP OPTIONS /api/v1/devices/d44debf6-291c-4465-8efc-72f104b51645/block responded 204 in 0.1339 ms
+2026-06-16 22:32:07.864 +03:00 [INF] HTTP POST /api/v1/devices/d44debf6-291c-4465-8efc-72f104b51645/block responded 200 in 112.3363 ms
+2026-06-16 22:32:07.875 +03:00 [INF] HTTP OPTIONS /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 204 in 0.0749 ms
+2026-06-16 22:32:07.893 +03:00 [INF] HTTP GET /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 200 in 12.2986 ms
+2026-06-16 22:32:11.310 +03:00 [INF] HTTP OPTIONS /api/v1/devices/d44debf6-291c-4465-8efc-72f104b51645/approve responded 204 in 0.1132 ms
+2026-06-16 22:32:11.337 +03:00 [INF] HTTP POST /api/v1/devices/d44debf6-291c-4465-8efc-72f104b51645/approve responded 200 in 20.4266 ms
+2026-06-16 22:32:11.357 +03:00 [INF] HTTP GET /api/v1/workstations/b5fc532d-5f63-42e3-b600-a6e98136c71c/details responded 200 in 10.6156 ms
